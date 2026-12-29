@@ -1,0 +1,11 @@
+# Per giocare (PC o Raspberry Pi 5)
+pygame>=2.1
+bleak            # sensore WitMotion via Bluetooth (non serve con --tastiera)
+
+numpy            # consigliato anche sul Raspberry Pi 5 (sudo apt install python3-numpy): "Pulizia del vetro" senza scatti
+
+# Solo sul Raspberry Pi 5, per il server della camera pneumatica (raspberry/pi_dac_server.py):
+# rpi-lgpio      (prende il posto di RPi.GPIO, che sul chip del Pi 5 non funziona)
+
+# Solo sul PC di sviluppo, per rigenerare immagini/suoni (strumenti/) e per i test:
+# pillow scipy   + ffmpeg installato nel sistema

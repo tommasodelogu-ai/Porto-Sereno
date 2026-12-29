@@ -1,0 +1,7209 @@
+{
+ "versione": 1,
+ "griglia": [
+  960,
+  540
+ ],
+ "passi": [
+  "B01",
+  "F01",
+  "C01",
+  "K01",
+  "B02",
+  "F02",
+  "B03",
+  "C02",
+  "K02",
+  "B04",
+  "F03",
+  "B05",
+  "C03",
+  "B06",
+  "K03",
+  "B07",
+  "F04",
+  "K04",
+  "B08",
+  "C04",
+  "B09",
+  "F05",
+  "C05",
+  "B10",
+  "K05",
+  "B11",
+  "K06",
+  "C06",
+  "B12",
+  "F06",
+  "B13",
+  "F07",
+  "K07",
+  "C07",
+  "B14",
+  "F08",
+  "B15",
+  "C08",
+  "K08",
+  "B16"
+ ],
+ "fasi": [
+  {
+   "n": 1,
+   "cod": "B01",
+   "zona": "borgo",
+   "file": "01_B01.png",
+   "rect": [
+    444,
+    236,
+    124,
+    80
+   ],
+   "centro": [
+    503,
+    287
+   ],
+   "px": 1640,
+   "dopo": []
+  },
+  {
+   "n": 2,
+   "cod": "F01",
+   "zona": "faro",
+   "file": "02_F01.png",
+   "rect": [
+    128,
+    348,
+    344,
+    248
+   ],
+   "centro": [
+    275,
+    496
+   ],
+   "px": 19353,
+   "dopo": []
+  },
+  {
+   "n": 3,
+   "cod": "C01",
+   "zona": "cabina",
+   "file": "03_C01.png",
+   "rect": [
+    552,
+    512,
+    140,
+    156
+   ],
+   "centro": [
+    619,
+    597
+   ],
+   "px": 6033,
+   "dopo": []
+  },
+  {
+   "n": 4,
+   "cod": "K01",
+   "zona": "container",
+   "file": "04_K01.png",
+   "rect": [
+    912,
+    580,
+    152,
+    136
+   ],
+   "centro": [
+    987,
+    651
+   ],
+   "px": 6020,
+   "dopo": []
+  },
+  {
+   "n": 5,
+   "cod": "B02",
+   "zona": "borgo",
+   "file": "05_B02.png",
+   "rect": [
+    732,
+    184,
+    208,
+    112
+   ],
+   "centro": [
+    833,
+    247
+   ],
+   "px": 5444,
+   "dopo": []
+  },
+  {
+   "n": 6,
+   "cod": "F02",
+   "zona": "faro",
+   "file": "06_F02.png",
+   "rect": [
+    200,
+    164,
+    152,
+    208
+   ],
+   "centro": [
+    258,
+    275
+   ],
+   "px": 7244,
+   "dopo": []
+  },
+  {
+   "n": 7,
+   "cod": "B03",
+   "zona": "borgo",
+   "file": "07_B03.png",
+   "rect": [
+    620,
+    100,
+    324,
+    248
+   ],
+   "centro": [
+    739,
+    227
+   ],
+   "px": 18910,
+   "dopo": []
+  },
+  {
+   "n": 8,
+   "cod": "C02",
+   "zona": "cabina",
+   "file": "08_C02.png",
+   "rect": [
+    516,
+    424,
+    320,
+    204
+   ],
+   "centro": [
+    683,
+    505
+   ],
+   "px": 24768,
+   "dopo": []
+  },
+  {
+   "n": 9,
+   "cod": "K02",
+   "zona": "container",
+   "file": "09_K02.png",
+   "rect": [
+    680,
+    552,
+    396,
+    164
+   ],
+   "centro": [
+    861,
+    635
+   ],
+   "px": 17987,
+   "dopo": [
+    "C01",
+    "C02"
+   ]
+  },
+  {
+   "n": 10,
+   "cod": "B04",
+   "zona": "borgo",
+   "file": "10_B04.png",
+   "rect": [
+    968,
+    256,
+    240,
+    196
+   ],
+   "centro": [
+    1096,
+    343
+   ],
+   "px": 8095,
+   "dopo": []
+  },
+  {
+   "n": 11,
+   "cod": "F03",
+   "zona": "faro",
+   "file": "11_F03.png",
+   "rect": [
+    224,
+    204,
+    32,
+    20
+   ],
+   "centro": [
+    239,
+    212
+   ],
+   "px": 260,
+   "dopo": []
+  },
+  {
+   "n": 12,
+   "cod": "B05",
+   "zona": "borgo",
+   "file": "12_B05.png",
+   "rect": [
+    524,
+    212,
+    264,
+    216
+   ],
+   "centro": [
+    632,
+    317
+   ],
+   "px": 16264,
+   "dopo": []
+  },
+  {
+   "n": 13,
+   "cod": "C03",
+   "zona": "cabina",
+   "file": "13_C03.png",
+   "rect": [
+    340,
+    560,
+    184,
+    152
+   ],
+   "centro": [
+    425,
+    635
+   ],
+   "px": 9344,
+   "dopo": [
+    "F01"
+   ]
+  },
+  {
+   "n": 14,
+   "cod": "B06",
+   "zona": "borgo",
+   "file": "14_B06.png",
+   "rect": [
+    704,
+    308,
+    164,
+    136
+   ],
+   "centro": [
+    790,
+    386
+   ],
+   "px": 6764,
+   "dopo": [
+    "C02"
+   ]
+  },
+  {
+   "n": 15,
+   "cod": "K03",
+   "zona": "container",
+   "file": "15_K03.png",
+   "rect": [
+    688,
+    512,
+    308,
+    176
+   ],
+   "centro": [
+    896,
+    596
+   ],
+   "px": 8265,
+   "dopo": [
+    "C02"
+   ]
+  },
+  {
+   "n": 16,
+   "cod": "B07",
+   "zona": "borgo",
+   "file": "16_B07.png",
+   "rect": [
+    428,
+    8,
+    348,
+    464
+   ],
+   "centro": [
+    564,
+    307
+   ],
+   "px": 9111,
+   "dopo": [
+    "C02"
+   ]
+  },
+  {
+   "n": 17,
+   "cod": "F04",
+   "zona": "faro",
+   "file": "17_F04.png",
+   "rect": [
+    240,
+    240,
+    124,
+    148
+   ],
+   "centro": [
+    301,
+    310
+   ],
+   "px": 5608,
+   "dopo": []
+  },
+  {
+   "n": 18,
+   "cod": "K04",
+   "zona": "container",
+   "file": "18_K04.png",
+   "rect": [
+    1072,
+    468,
+    100,
+    124
+   ],
+   "centro": [
+    1113,
+    534
+   ],
+   "px": 2792,
+   "dopo": []
+  },
+  {
+   "n": 19,
+   "cod": "B08",
+   "zona": "borgo",
+   "file": "19_B08.png",
+   "rect": [
+    1016,
+    164,
+    152,
+    216
+   ],
+   "centro": [
+    1089,
+    269
+   ],
+   "px": 10303,
+   "dopo": []
+  },
+  {
+   "n": 20,
+   "cod": "C04",
+   "zona": "cabina",
+   "file": "20_C04.png",
+   "rect": [
+    544,
+    528,
+    148,
+    152
+   ],
+   "centro": [
+    619,
+    606
+   ],
+   "px": 6348,
+   "dopo": []
+  },
+  {
+   "n": 21,
+   "cod": "B09",
+   "zona": "borgo",
+   "file": "21_B09.png",
+   "rect": [
+    972,
+    48,
+    212,
+    184
+   ],
+   "centro": [
+    1077,
+    139
+   ],
+   "px": 14683,
+   "dopo": [
+    "B08"
+   ]
+  },
+  {
+   "n": 22,
+   "cod": "F05",
+   "zona": "faro",
+   "file": "22_F05.png",
+   "rect": [
+    124,
+    428,
+    196,
+    156
+   ],
+   "centro": [
+    210,
+    504
+   ],
+   "px": 10391,
+   "dopo": []
+  },
+  {
+   "n": 23,
+   "cod": "C05",
+   "zona": "cabina",
+   "file": "23_C05.png",
+   "rect": [
+    504,
+    560,
+    104,
+    92
+   ],
+   "centro": [
+    547,
+    604
+   ],
+   "px": 2463,
+   "dopo": [
+    "C04"
+   ]
+  },
+  {
+   "n": 24,
+   "cod": "B10",
+   "zona": "borgo",
+   "file": "24_B10.png",
+   "rect": [
+    412,
+    420,
+    108,
+    108
+   ],
+   "centro": [
+    461,
+    474
+   ],
+   "px": 3924,
+   "dopo": [
+    "F01"
+   ]
+  },
+  {
+   "n": 25,
+   "cod": "K05",
+   "zona": "container",
+   "file": "25_K05.png",
+   "rect": [
+    704,
+    512,
+    116,
+    132
+   ],
+   "centro": [
+    752,
+    595
+   ],
+   "px": 3798,
+   "dopo": [
+    "C02"
+   ]
+  },
+  {
+   "n": 26,
+   "cod": "B11",
+   "zona": "borgo",
+   "file": "26_B11.png",
+   "rect": [
+    484,
+    28,
+    152,
+    144
+   ],
+   "centro": [
+    558,
+    112
+   ],
+   "px": 6138,
+   "dopo": []
+  },
+  {
+   "n": 27,
+   "cod": "K06",
+   "zona": "container",
+   "file": "27_K06.png",
+   "rect": [
+    928,
+    448,
+    124,
+    228
+   ],
+   "centro": [
+    979,
+    576
+   ],
+   "px": 3658,
+   "dopo": [
+    "K02",
+    "K03"
+   ]
+  },
+  {
+   "n": 28,
+   "cod": "C06",
+   "zona": "cabina",
+   "file": "28_C06.png",
+   "rect": [
+    1032,
+    344,
+    152,
+    128
+   ],
+   "centro": [
+    1104,
+    404
+   ],
+   "px": 4192,
+   "dopo": [
+    "B04",
+    "K04",
+    "B08"
+   ]
+  },
+  {
+   "n": 29,
+   "cod": "B12",
+   "zona": "borgo",
+   "file": "29_B12.png",
+   "rect": [
+    724,
+    344,
+    244,
+    172
+   ],
+   "centro": [
+    855,
+    446
+   ],
+   "px": 12560,
+   "dopo": [
+    "C02",
+    "B06",
+    "K03",
+    "K06"
+   ]
+  },
+  {
+   "n": 30,
+   "cod": "F06",
+   "zona": "faro",
+   "file": "30_F06.png",
+   "rect": [
+    144,
+    248,
+    124,
+    148
+   ],
+   "centro": [
+    220,
+    335
+   ],
+   "px": 1594,
+   "dopo": []
+  },
+  {
+   "n": 31,
+   "cod": "B13",
+   "zona": "borgo",
+   "file": "31_B13.png",
+   "rect": [
+    748,
+    352,
+    76,
+    80
+   ],
+   "centro": [
+    785,
+    388
+   ],
+   "px": 1923,
+   "dopo": [
+    "C02"
+   ]
+  },
+  {
+   "n": 32,
+   "cod": "F07",
+   "zona": "faro",
+   "file": "32_F07.png",
+   "rect": [
+    36,
+    152,
+    132,
+    192
+   ],
+   "centro": [
+    95,
+    261
+   ],
+   "px": 1386,
+   "dopo": []
+  },
+  {
+   "n": 33,
+   "cod": "K07",
+   "zona": "container",
+   "file": "33_K07.png",
+   "rect": [
+    1064,
+    540,
+    164,
+    152
+   ],
+   "centro": [
+    1144,
+    622
+   ],
+   "px": 7253,
+   "dopo": [
+    "K04"
+   ]
+  },
+  {
+   "n": 34,
+   "cod": "C07",
+   "zona": "cabina",
+   "file": "34_C07.png",
+   "rect": [
+    184,
+    604,
+    396,
+    96
+   ],
+   "centro": [
+    263,
+    661
+   ],
+   "px": 2662,
+   "dopo": []
+  },
+  {
+   "n": 35,
+   "cod": "B14",
+   "zona": "borgo",
+   "file": "35_B14.png",
+   "rect": [
+    728,
+    316,
+    116,
+    124
+   ],
+   "centro": [
+    793,
+    366
+   ],
+   "px": 3429,
+   "dopo": [
+    "C02",
+    "B06"
+   ]
+  },
+  {
+   "n": 36,
+   "cod": "F08",
+   "zona": "faro",
+   "file": "36_F08.png",
+   "rect": [
+    288,
+    36,
+    76,
+    100
+   ],
+   "centro": [
+    326,
+    96
+   ],
+   "px": 1872,
+   "dopo": []
+  },
+  {
+   "n": 37,
+   "cod": "B15",
+   "zona": "borgo",
+   "file": "37_B15.png",
+   "rect": [
+    684,
+    320,
+    212,
+    64
+   ],
+   "centro": [
+    792,
+    353
+   ],
+   "px": 155,
+   "dopo": []
+  },
+  {
+   "n": 38,
+   "cod": "C08",
+   "zona": "cabina",
+   "file": "38_C08.png",
+   "rect": [
+    344,
+    444,
+    340,
+    228
+   ],
+   "centro": [
+    491,
+    581
+   ],
+   "px": 1301,
+   "dopo": [
+    "F01"
+   ]
+  },
+  {
+   "n": 39,
+   "cod": "K08",
+   "zona": "container",
+   "file": "39_K08.png",
+   "rect": [
+    696,
+    448,
+    568,
+    216
+   ],
+   "centro": [
+    1118,
+    530
+   ],
+   "px": 3197,
+   "dopo": [
+    "C02"
+   ]
+  },
+  {
+   "n": 40,
+   "cod": "B16",
+   "zona": "borgo",
+   "file": "40_B16.png",
+   "rect": [
+    644,
+    352,
+    88,
+    92
+   ],
+   "centro": [
+    690,
+    401
+   ],
+   "px": 2632,
+   "dopo": [
+    "C02",
+    "B06"
+   ]
+  }
+ ],
+ "sopra_luce": [
+  "F07"
+ ],
+ "in_cima": [
+  "B15"
+ ],
+ "luce_giorno": {
+  "rect": [
+   0,
+   100,
+   356,
+   268
+  ],
+  "fase": "F03"
+ },
+ "fascio": [
+  {
+   "file": "f00.png",
+   "rect": [
+    196,
+    168,
+    184,
+    80
+   ],
+   "angolo": 0
+  },
+  {
+   "file": "f01.png",
+   "rect": [
+    196,
+    168,
+    156,
+    88
+   ],
+   "angolo": 15
+  },
+  {
+   "file": "f02.png",
+   "rect": [
+    196,
+    168,
+    132,
+    96
+   ],
+   "angolo": 30
+  },
+  {
+   "file": "f03.png",
+   "rect": [
+    196,
+    168,
+    116,
+    100
+   ],
+   "angolo": 45
+  },
+  {
+   "file": "f04.png",
+   "rect": [
+    196,
+    168,
+    220,
+    432
+   ],
+   "angolo": 60
+  },
+  {
+   "file": "f05.png",
+   "rect": [
+    196,
+    168,
+    220,
+    444
+   ],
+   "angolo": 75
+  },
+  {
+   "file": "f06.png",
+   "rect": [
+    128,
+    168,
+    228,
+    444
+   ],
+   "angolo": 90
+  },
+  {
+   "file": "f07.png",
+   "rect": [
+    32,
+    168,
+    256,
+    444
+   ],
+   "angolo": 105
+  },
+  {
+   "file": "f08.png",
+   "rect": [
+    0,
+    168,
+    288,
+    432
+   ],
+   "angolo": 120
+  },
+  {
+   "file": "f09.png",
+   "rect": [
+    0,
+    168,
+    288,
+    392
+   ],
+   "angolo": 135
+  },
+  {
+   "file": "f10.png",
+   "rect": [
+    0,
+    168,
+    288,
+    296
+   ],
+   "angolo": 150
+  },
+  {
+   "file": "f11.png",
+   "rect": [
+    0,
+    168,
+    288,
+    192
+   ],
+   "angolo": 165
+  },
+  {
+   "file": "f12.png",
+   "rect": [
+    0,
+    136,
+    288,
+    148
+   ],
+   "angolo": 180
+  },
+  {
+   "file": "f13.png",
+   "rect": [
+    0,
+    64,
+    288,
+    184
+   ],
+   "angolo": 195
+  },
+  {
+   "file": "f14.png",
+   "rect": [
+    0,
+    0,
+    288,
+    248
+   ],
+   "angolo": 210
+  },
+  {
+   "file": "f15.png",
+   "rect": [
+    0,
+    0,
+    288,
+    248
+   ],
+   "angolo": 225
+  },
+  {
+   "file": "f16.png",
+   "rect": [
+    16,
+    0,
+    272,
+    248
+   ],
+   "angolo": 240
+  },
+  {
+   "file": "f17.png",
+   "rect": [
+    112,
+    0,
+    176,
+    248
+   ],
+   "angolo": 255
+  },
+  {
+   "file": "f18.png",
+   "rect": [
+    176,
+    0,
+    128,
+    248
+   ],
+   "angolo": 270
+  },
+  {
+   "file": "f19.png",
+   "rect": [
+    196,
+    0,
+    176,
+    248
+   ],
+   "angolo": 285
+  },
+  {
+   "file": "f20.png",
+   "rect": [
+    196,
+    0,
+    268,
+    248
+   ],
+   "angolo": 300
+  },
+  {
+   "file": "f21.png",
+   "rect": [
+    196,
+    0,
+    396,
+    248
+   ],
+   "angolo": 315
+  },
+  {
+   "file": "f22.png",
+   "rect": [
+    196,
+    0,
+    416,
+    248
+   ],
+   "angolo": 330
+  },
+  {
+   "file": "f23.png",
+   "rect": [
+    196,
+    0,
+    416,
+    248
+   ],
+   "angolo": 345
+  }
+ ],
+ "lanterna": [
+  240,
+  210
+ ],
+ "casa": [
+  784.0,
+  426.7
+ ],
+ "nodi": {
+  "controllo": [
+   329.3,
+   354.7
+  ],
+  "relax": [
+   658.7,
+   536.0
+  ],
+  "sereno": [
+   1064.0,
+   565.3
+  ]
+ },
+ "sentieri": {
+  "controllo": [
+   [
+    784.0,
+    426.7
+   ],
+   [
+    782.7,
+    427.6
+   ],
+   [
+    780.0,
+    429.4
+   ],
+   [
+    776.0,
+    432.2
+   ],
+   [
+    770.7,
+    435.8
+   ],
+   [
+    765.3,
+    439.2
+   ],
+   [
+    760.0,
+    442.2
+   ],
+   [
+    754.7,
+    444.8
+   ],
+   [
+    749.3,
+    447.2
+   ],
+   [
+    743.8,
+    448.8
+   ],
+   [
+    738.2,
+    449.8
+   ],
+   [
+    732.3,
+    450.2
+   ],
+   [
+    726.3,
+    449.8
+   ],
+   [
+    720.5,
+    449.0
+   ],
+   [
+    714.8,
+    447.7
+   ],
+   [
+    709.3,
+    445.8
+   ],
+   [
+    704.0,
+    443.5
+   ],
+   [
+    698.2,
+    441.8
+   ],
+   [
+    691.8,
+    440.8
+   ],
+   [
+    685.0,
+    440.5
+   ],
+   [
+    677.7,
+    440.8
+   ],
+   [
+    670.9,
+    440.8
+   ],
+   [
+    664.8,
+    440.5
+   ],
+   [
+    659.2,
+    439.8
+   ],
+   [
+    654.2,
+    438.8
+   ],
+   [
+    649.2,
+    437.2
+   ],
+   [
+    644.2,
+    435.1
+   ],
+   [
+    639.2,
+    432.3
+   ],
+   [
+    634.2,
+    429.0
+   ],
+   [
+    629.6,
+    426.1
+   ],
+   [
+    625.4,
+    423.6
+   ],
+   [
+    621.7,
+    421.5
+   ],
+   [
+    618.3,
+    419.8
+   ],
+   [
+    614.2,
+    417.8
+   ],
+   [
+    609.2,
+    415.2
+   ],
+   [
+    603.3,
+    412.3
+   ],
+   [
+    596.7,
+    409.0
+   ],
+   [
+    590.0,
+    405.7
+   ],
+   [
+    583.3,
+    402.3
+   ],
+   [
+    576.7,
+    399.0
+   ],
+   [
+    570.0,
+    395.7
+   ],
+   [
+    563.9,
+    392.8
+   ],
+   [
+    558.4,
+    390.5
+   ],
+   [
+    553.5,
+    388.7
+   ],
+   [
+    549.2,
+    387.3
+   ],
+   [
+    544.1,
+    385.6
+   ],
+   [
+    538.2,
+    383.4
+   ],
+   [
+    531.7,
+    380.8
+   ],
+   [
+    524.3,
+    377.8
+   ],
+   [
+    517.8,
+    375.3
+   ],
+   [
+    512.2,
+    373.3
+   ],
+   [
+    507.3,
+    371.8
+   ],
+   [
+    503.3,
+    370.8
+   ],
+   [
+    498.4,
+    370.0
+   ],
+   [
+    492.6,
+    369.3
+   ],
+   [
+    485.8,
+    368.8
+   ],
+   [
+    478.2,
+    368.5
+   ],
+   [
+    471.2,
+    367.8
+   ],
+   [
+    464.8,
+    366.8
+   ],
+   [
+    459.2,
+    365.5
+   ],
+   [
+    454.2,
+    363.8
+   ],
+   [
+    449.6,
+    361.4
+   ],
+   [
+    445.4,
+    358.2
+   ],
+   [
+    441.7,
+    354.3
+   ],
+   [
+    438.3,
+    349.7
+   ],
+   [
+    435.2,
+    345.0
+   ],
+   [
+    432.2,
+    340.3
+   ],
+   [
+    429.3,
+    335.7
+   ],
+   [
+    426.7,
+    331.0
+   ],
+   [
+    423.8,
+    326.5
+   ],
+   [
+    420.8,
+    322.2
+   ],
+   [
+    417.7,
+    318.0
+   ],
+   [
+    414.3,
+    314.0
+   ],
+   [
+    410.8,
+    310.4
+   ],
+   [
+    406.9,
+    307.2
+   ],
+   [
+    402.8,
+    304.5
+   ],
+   [
+    398.5,
+    302.2
+   ],
+   [
+    394.2,
+    300.6
+   ],
+   [
+    389.8,
+    299.8
+   ],
+   [
+    385.5,
+    299.7
+   ],
+   [
+    381.2,
+    300.3
+   ],
+   [
+    377.5,
+    302.0
+   ],
+   [
+    374.5,
+    304.7
+   ],
+   [
+    372.2,
+    308.3
+   ],
+   [
+    370.5,
+    313.0
+   ],
+   [
+    368.6,
+    317.5
+   ],
+   [
+    366.4,
+    321.8
+   ],
+   [
+    364.0,
+    326.0
+   ],
+   [
+    361.3,
+    330.0
+   ],
+   [
+    358.3,
+    333.8
+   ],
+   [
+    355.0,
+    337.5
+   ],
+   [
+    351.3,
+    341.0
+   ],
+   [
+    347.3,
+    344.3
+   ],
+   [
+    343.6,
+    347.2
+   ],
+   [
+    340.1,
+    349.5
+   ],
+   [
+    336.8,
+    351.3
+   ],
+   [
+    333.8,
+    352.7
+   ],
+   [
+    331.6,
+    353.7
+   ],
+   [
+    330.1,
+    354.3
+   ],
+   [
+    329.3,
+    354.7
+   ]
+  ],
+  "relax": [
+   [
+    784.0,
+    426.7
+   ],
+   [
+    782.7,
+    427.6
+   ],
+   [
+    780.0,
+    429.4
+   ],
+   [
+    776.0,
+    432.2
+   ],
+   [
+    770.7,
+    435.8
+   ],
+   [
+    765.3,
+    439.2
+   ],
+   [
+    760.0,
+    442.2
+   ],
+   [
+    754.7,
+    444.8
+   ],
+   [
+    749.3,
+    447.2
+   ],
+   [
+    743.8,
+    448.8
+   ],
+   [
+    738.2,
+    449.8
+   ],
+   [
+    732.3,
+    450.2
+   ],
+   [
+    726.3,
+    449.8
+   ],
+   [
+    720.5,
+    449.0
+   ],
+   [
+    714.8,
+    447.7
+   ],
+   [
+    709.3,
+    445.8
+   ],
+   [
+    704.0,
+    443.5
+   ],
+   [
+    698.8,
+    442.0
+   ],
+   [
+    693.6,
+    441.3
+   ],
+   [
+    688.5,
+    441.5
+   ],
+   [
+    683.5,
+    442.5
+   ],
+   [
+    678.8,
+    444.1
+   ],
+   [
+    674.5,
+    446.2
+   ],
+   [
+    670.5,
+    449.0
+   ],
+   [
+    666.8,
+    452.3
+   ],
+   [
+    663.8,
+    456.1
+   ],
+   [
+    661.2,
+    460.2
+   ],
+   [
+    659.3,
+    464.8
+   ],
+   [
+    658.0,
+    469.8
+   ],
+   [
+    657.1,
+    475.2
+   ],
+   [
+    656.6,
+    481.1
+   ],
+   [
+    656.5,
+    487.3
+   ],
+   [
+    656.8,
+    494.0
+   ],
+   [
+    657.2,
+    501.0
+   ],
+   [
+    657.5,
+    508.3
+   ],
+   [
+    657.8,
+    516.0
+   ],
+   [
+    658.2,
+    524.0
+   ],
+   [
+    658.4,
+    530.0
+   ],
+   [
+    658.6,
+    534.0
+   ],
+   [
+    658.7,
+    536.0
+   ]
+  ],
+  "sereno": [
+   [
+    784.0,
+    426.7
+   ],
+   [
+    782.3,
+    426.1
+   ],
+   [
+    779.0,
+    424.9
+   ],
+   [
+    774.0,
+    423.2
+   ],
+   [
+    767.3,
+    420.8
+   ],
+   [
+    761.4,
+    417.7
+   ],
+   [
+    756.2,
+    413.7
+   ],
+   [
+    751.8,
+    408.8
+   ],
+   [
+    748.2,
+    403.2
+   ],
+   [
+    745.7,
+    397.4
+   ],
+   [
+    744.3,
+    391.6
+   ],
+   [
+    744.2,
+    385.7
+   ],
+   [
+    745.2,
+    379.7
+   ],
+   [
+    746.9,
+    374.3
+   ],
+   [
+    749.4,
+    369.7
+   ],
+   [
+    752.7,
+    365.7
+   ],
+   [
+    756.7,
+    362.3
+   ],
+   [
+    761.2,
+    359.6
+   ],
+   [
+    766.2,
+    357.4
+   ],
+   [
+    771.7,
+    355.8
+   ],
+   [
+    777.7,
+    354.8
+   ],
+   [
+    783.7,
+    354.2
+   ],
+   [
+    789.7,
+    353.8
+   ],
+   [
+    795.7,
+    353.8
+   ],
+   [
+    801.7,
+    354.2
+   ],
+   [
+    807.3,
+    354.8
+   ],
+   [
+    812.7,
+    355.6
+   ],
+   [
+    817.7,
+    356.7
+   ],
+   [
+    822.3,
+    358.0
+   ],
+   [
+    827.1,
+    359.2
+   ],
+   [
+    831.9,
+    360.4
+   ],
+   [
+    836.8,
+    361.5
+   ],
+   [
+    841.8,
+    362.5
+   ],
+   [
+    846.8,
+    363.2
+   ],
+   [
+    851.8,
+    363.5
+   ],
+   [
+    856.8,
+    363.5
+   ],
+   [
+    861.8,
+    363.2
+   ],
+   [
+    866.8,
+    362.6
+   ],
+   [
+    871.8,
+    361.8
+   ],
+   [
+    876.8,
+    360.7
+   ],
+   [
+    881.8,
+    359.3
+   ],
+   [
+    887.0,
+    358.4
+   ],
+   [
+    892.3,
+    357.9
+   ],
+   [
+    897.8,
+    357.8
+   ],
+   [
+    903.5,
+    358.2
+   ],
+   [
+    908.9,
+    359.6
+   ],
+   [
+    914.1,
+    362.1
+   ],
+   [
+    919.0,
+    365.7
+   ],
+   [
+    923.7,
+    370.3
+   ],
+   [
+    928.2,
+    375.2
+   ],
+   [
+    932.5,
+    380.4
+   ],
+   [
+    936.7,
+    385.8
+   ],
+   [
+    940.7,
+    391.5
+   ],
+   [
+    944.7,
+    397.4
+   ],
+   [
+    948.7,
+    403.6
+   ],
+   [
+    952.7,
+    410.0
+   ],
+   [
+    956.7,
+    416.7
+   ],
+   [
+    960.8,
+    423.2
+   ],
+   [
+    964.9,
+    429.5
+   ],
+   [
+    969.2,
+    435.7
+   ],
+   [
+    973.5,
+    441.7
+   ],
+   [
+    977.7,
+    448.0
+   ],
+   [
+    981.7,
+    454.7
+   ],
+   [
+    985.5,
+    461.7
+   ],
+   [
+    989.2,
+    469.0
+   ],
+   [
+    992.5,
+    476.2
+   ],
+   [
+    995.5,
+    483.2
+   ],
+   [
+    998.2,
+    490.0
+   ],
+   [
+    1000.5,
+    496.7
+   ],
+   [
+    1003.2,
+    503.2
+   ],
+   [
+    1006.4,
+    509.5
+   ],
+   [
+    1010.0,
+    515.7
+   ],
+   [
+    1014.0,
+    521.7
+   ],
+   [
+    1018.6,
+    527.3
+   ],
+   [
+    1023.8,
+    532.7
+   ],
+   [
+    1029.5,
+    537.7
+   ],
+   [
+    1035.8,
+    542.3
+   ],
+   [
+    1041.8,
+    546.8
+   ],
+   [
+    1047.2,
+    551.2
+   ],
+   [
+    1052.3,
+    555.3
+   ],
+   [
+    1057.0,
+    559.3
+   ],
+   [
+    1060.5,
+    562.3
+   ],
+   [
+    1062.8,
+    564.3
+   ],
+   [
+    1064.0,
+    565.3
+   ]
+  ]
+ },
+ "luci": [
+  {
+   "xy": [
+    729.3,
+    333.3
+   ],
+   "r": 15,
+   "fase": "B06",
+   "col": [
+    255,
+    202,
+    134
+   ]
+  },
+  {
+   "xy": [
+    782.7,
+    317.3
+   ],
+   "r": 11,
+   "fase": "B06",
+   "col": [
+    255,
+    202,
+    134
+   ]
+  },
+  {
+   "xy": [
+    836.0,
+    333.3
+   ],
+   "r": 15,
+   "fase": "B06",
+   "col": [
+    255,
+    202,
+    134
+   ]
+  },
+  {
+   "xy": [
+    724.0,
+    376.0
+   ],
+   "r": 15,
+   "fase": "B06",
+   "col": [
+    255,
+    202,
+    134
+   ]
+  },
+  {
+   "xy": [
+    842.7,
+    372.0
+   ],
+   "r": 15,
+   "fase": "B06",
+   "col": [
+    255,
+    202,
+    134
+   ]
+  },
+  {
+   "xy": [
+    704.0,
+    577.3
+   ],
+   "r": 15,
+   "fase": "K08",
+   "col": [
+    255,
+    202,
+    134
+   ]
+  },
+  {
+   "xy": [
+    876.0,
+    581.3
+   ],
+   "r": 15,
+   "fase": "K08",
+   "col": [
+    255,
+    202,
+    134
+   ]
+  },
+  {
+   "xy": [
+    205.3,
+    502.7
+   ],
+   "r": 15,
+   "fase": "F05",
+   "col": [
+    255,
+    202,
+    134
+   ]
+  },
+  {
+   "xy": [
+    581.3,
+    558.7
+   ],
+   "r": 11,
+   "fase": "C01",
+   "col": [
+    255,
+    198,
+    124
+   ]
+  },
+  {
+   "xy": [
+    566.7,
+    609.3
+   ],
+   "r": 9,
+   "fase": "C07",
+   "col": [
+    90,
+    255,
+    140
+   ]
+  },
+  {
+   "xy": [
+    953.3,
+    464.0
+   ],
+   "r": 13,
+   "fase": "K06",
+   "col": [
+    192,
+    218,
+    255
+   ]
+  },
+  {
+   "xy": [
+    154.7,
+    154.7
+   ],
+   "r": 8,
+   "fase": "F07",
+   "col": [
+    255,
+    56,
+    52
+   ]
+  },
+  {
+   "xy": [
+    104.0,
+    217.3
+   ],
+   "r": 8,
+   "fase": "F07",
+   "col": [
+    255,
+    56,
+    52
+   ]
+  },
+  {
+   "xy": [
+    49.3,
+    286.7
+   ],
+   "r": 8,
+   "fase": "F07",
+   "col": [
+    70,
+    255,
+    110
+   ]
+  },
+  {
+   "xy": [
+    1176.0,
+    546.7
+   ],
+   "r": 4,
+   "fase": "K07",
+   "col": [
+    255,
+    242,
+    208
+   ]
+  },
+  {
+   "xy": [
+    1133.3,
+    313.3
+   ],
+   "r": 5,
+   "fase": "B08",
+   "col": [
+    255,
+    184,
+    96
+   ]
+  },
+  {
+   "xy": [
+    1097.3,
+    338.7
+   ],
+   "r": 5,
+   "fase": "B08",
+   "col": [
+    255,
+    184,
+    96
+   ]
+  },
+  {
+   "xy": [
+    1137.3,
+    358.7
+   ],
+   "r": 5,
+   "fase": "B08",
+   "col": [
+    255,
+    184,
+    96
+   ]
+  }
+ ],
+ "comignoli": [
+  {
+   "xy": [
+    518.7,
+    168.0
+   ],
+   "fase": 0
+  }
+ ],
+ "davanti": [
+  {
+   "nome": "banco_rosso",
+   "fase": "B14",
+   "file": "banco_rosso.png",
+   "rect": [
+    724,
+    312,
+    60,
+    56
+   ],
+   "base_y": 344
+  },
+  {
+   "nome": "banco_verde",
+   "fase": "B14",
+   "file": "banco_verde.png",
+   "rect": [
+    784,
+    312,
+    60,
+    52
+   ],
+   "base_y": 344
+  },
+  {
+   "nome": "chiesa",
+   "fase": "B12",
+   "file": "chiesa.png",
+   "rect": [
+    816,
+    336,
+    128,
+    176
+   ],
+   "base_y": 499
+  }
+ ],
+ "finestre": [
+  {
+   "rect": [
+    488,
+    268,
+    8,
+    12
+   ],
+   "vetro": "w00.png",
+   "fase": 0,
+   "px": 16,
+   "tono": "caldo",
+   "sempre": true,
+   "spenta": false,
+   "dipinto": "d00.png",
+   "maschera": "m00.png",
+   "montanti": "n00.png"
+  },
+  {
+   "rect": [
+    532,
+    244,
+    4,
+    12
+   ],
+   "vetro": "w01.png",
+   "fase": 0,
+   "px": 17,
+   "tono": "caldo",
+   "sempre": true,
+   "spenta": false,
+   "dipinto": "d01.png",
+   "maschera": "m01.png",
+   "montanti": "n01.png"
+  },
+  {
+   "rect": [
+    264,
+    320,
+    12,
+    20
+   ],
+   "vetro": "w02.png",
+   "fase": "F02",
+   "px": 38,
+   "tono": "caldo",
+   "sempre": true,
+   "spenta": false,
+   "dipinto": "d02.png",
+   "maschera": "m02.png",
+   "montanti": "n02.png"
+  },
+  {
+   "rect": [
+    672,
+    148,
+    8,
+    8
+   ],
+   "vetro": "w03.png",
+   "fase": "B03",
+   "px": 12,
+   "tono": "tenda",
+   "sempre": false,
+   "spenta": false,
+   "dipinto": "d03.png",
+   "maschera": "m03.png",
+   "montanti": "n03.png"
+  },
+  {
+   "rect": [
+    664,
+    180,
+    12,
+    24
+   ],
+   "vetro": "w04.png",
+   "fase": "B03",
+   "px": 34,
+   "tono": "caldo",
+   "sempre": false,
+   "spenta": false,
+   "dipinto": "d04.png",
+   "maschera": "m04.png",
+   "montanti": "n04.png"
+  },
+  {
+   "rect": [
+    700,
+    196,
+    8,
+    24
+   ],
+   "vetro": "w05.png",
+   "fase": "B03",
+   "px": 48,
+   "tono": "caldo",
+   "sempre": false,
+   "spenta": false,
+   "dipinto": "d05.png",
+   "maschera": "m05.png",
+   "montanti": "n05.png"
+  },
+  {
+   "rect": [
+    700,
+    240,
+    8,
+    20
+   ],
+   "vetro": "w06.png",
+   "fase": "B03",
+   "px": 29,
+   "tono": "tenda",
+   "sempre": false,
+   "spenta": false,
+   "dipinto": "d06.png",
+   "maschera": "m06.png",
+   "montanti": "n06.png"
+  },
+  {
+   "rect": [
+    748,
+    164,
+    8,
+    12
+   ],
+   "vetro": "w07.png",
+   "fase": "B03",
+   "px": 18,
+   "tono": "caldo",
+   "sempre": false,
+   "spenta": true,
+   "dipinto": "d07.png",
+   "maschera": "m07.png"
+  },
+  {
+   "rect": [
+    744,
+    184,
+    12,
+    28
+   ],
+   "vetro": "w08.png",
+   "fase": "B03",
+   "px": 75,
+   "tono": "caldo",
+   "sempre": false,
+   "spenta": false,
+   "dipinto": "d08.png",
+   "maschera": "m08.png",
+   "montanti": "n08.png"
+  },
+  {
+   "rect": [
+    604,
+    280,
+    8,
+    16
+   ],
+   "vetro": "w09.png",
+   "fase": "B05",
+   "px": 19,
+   "tono": "tenda",
+   "sempre": false,
+   "spenta": false,
+   "dipinto": "d09.png",
+   "maschera": "m09.png",
+   "montanti": "n09.png"
+  },
+  {
+   "rect": [
+    564,
+    296,
+    8,
+    20
+   ],
+   "vetro": "w10.png",
+   "fase": "B05",
+   "px": 29,
+   "tono": "tenda",
+   "sempre": false,
+   "spenta": false,
+   "dipinto": "d10.png",
+   "maschera": "m10.png",
+   "montanti": "n10.png"
+  },
+  {
+   "rect": [
+    564,
+    328,
+    8,
+    20
+   ],
+   "vetro": "w11.png",
+   "fase": "B05",
+   "px": 27,
+   "tono": "caldo",
+   "sempre": false,
+   "spenta": false,
+   "dipinto": "d11.png",
+   "maschera": "m11.png",
+   "montanti": "n11.png"
+  },
+  {
+   "rect": [
+    608,
+    320,
+    8,
+    16
+   ],
+   "vetro": "w12.png",
+   "fase": "B05",
+   "px": 26,
+   "tono": "caldo",
+   "sempre": false,
+   "spenta": false,
+   "dipinto": "d12.png",
+   "maschera": "m12.png",
+   "montanti": "n12.png"
+  },
+  {
+   "rect": [
+    608,
+    352,
+    8,
+    16
+   ],
+   "vetro": "w13.png",
+   "fase": "B05",
+   "px": 26,
+   "tono": "caldo",
+   "sempre": false,
+   "spenta": true,
+   "dipinto": "d13.png",
+   "maschera": "m13.png",
+   "montanti": "n13.png"
+  },
+  {
+   "rect": [
+    656,
+    284,
+    4,
+    12
+   ],
+   "vetro": "w14.png",
+   "fase": "B05",
+   "px": 5,
+   "tono": "caldo",
+   "sempre": false,
+   "spenta": true,
+   "dipinto": "d14.png",
+   "maschera": "m14.png"
+  },
+  {
+   "rect": [
+    652,
+    312,
+    8,
+    16
+   ],
+   "vetro": "w15.png",
+   "fase": "B05",
+   "px": 36,
+   "tono": "tenda",
+   "sempre": false,
+   "spenta": false,
+   "dipinto": "d15.png",
+   "maschera": "m15.png",
+   "montanti": "n15.png"
+  },
+  {
+   "rect": [
+    652,
+    344,
+    8,
+    16
+   ],
+   "vetro": "w16.png",
+   "fase": "B05",
+   "px": 28,
+   "tono": "caldo",
+   "sempre": false,
+   "spenta": false,
+   "dipinto": "d16.png",
+   "maschera": "m16.png",
+   "montanti": "n16.png"
+  },
+  {
+   "rect": [
+    1020,
+    116,
+    8,
+    16
+   ],
+   "vetro": "w17.png",
+   "fase": "B09",
+   "px": 13,
+   "tono": "caldo",
+   "sempre": false,
+   "spenta": false,
+   "dipinto": "d17.png",
+   "maschera": "m17.png",
+   "montanti": "n17.png"
+  },
+  {
+   "rect": [
+    1020,
+    144,
+    8,
+    16
+   ],
+   "vetro": "w18.png",
+   "fase": "B09",
+   "px": 12,
+   "tono": "caldo",
+   "sempre": false,
+   "spenta": true,
+   "dipinto": "d18.png",
+   "maschera": "m18.png",
+   "montanti": "n18.png"
+  },
+  {
+   "rect": [
+    1056,
+    132,
+    8,
+    20
+   ],
+   "vetro": "w19.png",
+   "fase": "B09",
+   "px": 17,
+   "tono": "tenda",
+   "sempre": false,
+   "spenta": false,
+   "dipinto": "d19.png",
+   "maschera": "m19.png",
+   "montanti": "n19.png"
+  },
+  {
+   "rect": [
+    1056,
+    164,
+    8,
+    16
+   ],
+   "vetro": "w20.png",
+   "fase": "B09",
+   "px": 17,
+   "tono": "caldo",
+   "sempre": false,
+   "spenta": false,
+   "dipinto": "d20.png",
+   "maschera": "m20.png",
+   "montanti": "n20.png"
+  },
+  {
+   "rect": [
+    1100,
+    128,
+    8,
+    16
+   ],
+   "vetro": "w21.png",
+   "fase": "B09",
+   "px": 19,
+   "tono": "tenda",
+   "sempre": false,
+   "spenta": false,
+   "dipinto": "d21.png",
+   "maschera": "m21.png",
+   "montanti": "n21.png"
+  },
+  {
+   "rect": [
+    1100,
+    156,
+    8,
+    12
+   ],
+   "vetro": "w22.png",
+   "fase": "B09",
+   "px": 12,
+   "tono": "caldo",
+   "sempre": false,
+   "spenta": false,
+   "dipinto": "d22.png",
+   "maschera": "m22.png",
+   "montanti": "n22.png"
+  },
+  {
+   "rect": [
+    1044,
+    232,
+    8,
+    12
+   ],
+   "vetro": "w23.png",
+   "fase": "B08",
+   "px": 20,
+   "tono": "caldo",
+   "sempre": false,
+   "spenta": false,
+   "dipinto": "d23.png",
+   "maschera": "m23.png",
+   "montanti": "n23.png"
+  },
+  {
+   "rect": [
+    1076,
+    240,
+    8,
+    16
+   ],
+   "vetro": "w24.png",
+   "fase": "B08",
+   "px": 26,
+   "tono": "caldo",
+   "sempre": false,
+   "spenta": false,
+   "dipinto": "d24.png",
+   "maschera": "m24.png",
+   "montanti": "n24.png"
+  },
+  {
+   "rect": [
+    1092,
+    232,
+    8,
+    12
+   ],
+   "vetro": "w25.png",
+   "fase": "B08",
+   "px": 23,
+   "tono": "tenda",
+   "sempre": false,
+   "spenta": false,
+   "dipinto": "d25.png",
+   "maschera": "m25.png",
+   "montanti": "n25.png"
+  },
+  {
+   "rect": [
+    1112,
+    220,
+    8,
+    16
+   ],
+   "vetro": "w26.png",
+   "fase": "B08",
+   "px": 26,
+   "tono": "caldo",
+   "sempre": false,
+   "spenta": true,
+   "dipinto": "d26.png",
+   "maschera": "m26.png",
+   "montanti": "n26.png"
+  },
+  {
+   "rect": [
+    1072,
+    272,
+    24,
+    24
+   ],
+   "vetro": "w27.png",
+   "fase": "B08",
+   "px": 118,
+   "tono": "caldo",
+   "sempre": true,
+   "spenta": false,
+   "dipinto": "d27.png",
+   "maschera": "m27.png",
+   "montanti": "n27.png"
+  },
+  {
+   "rect": [
+    1112,
+    260,
+    12,
+    16
+   ],
+   "vetro": "w28.png",
+   "fase": "B08",
+   "px": 48,
+   "tono": "caldo",
+   "sempre": true,
+   "spenta": false,
+   "dipinto": "d28.png",
+   "maschera": "m28.png",
+   "montanti": "n28.png"
+  },
+  {
+   "rect": [
+    844,
+    440,
+    8,
+    8
+   ],
+   "vetro": "w29.png",
+   "fase": "B12",
+   "px": 9,
+   "tono": "candela",
+   "sempre": true,
+   "spenta": false,
+   "dipinto": "d29.png",
+   "maschera": "m29.png"
+  },
+  {
+   "rect": [
+    880,
+    460,
+    8,
+    16
+   ],
+   "vetro": "w30.png",
+   "fase": "B12",
+   "px": 31,
+   "tono": "candela",
+   "sempre": true,
+   "spenta": false,
+   "dipinto": "d30.png",
+   "maschera": "m30.png"
+  },
+  {
+   "rect": [
+    900,
+    448,
+    8,
+    16
+   ],
+   "vetro": "w31.png",
+   "fase": "B12",
+   "px": 26,
+   "tono": "candela",
+   "sempre": true,
+   "spenta": false,
+   "dipinto": "d31.png",
+   "maschera": "m31.png"
+  },
+  {
+   "rect": [
+    468,
+    472,
+    12,
+    12
+   ],
+   "vetro": "w32.png",
+   "fase": "B10",
+   "px": 33,
+   "tono": "candela",
+   "sempre": true,
+   "spenta": false,
+   "dipinto": "d32.png",
+   "maschera": "m32.png"
+  },
+  {
+   "rect": [
+    764,
+    604,
+    8,
+    16
+   ],
+   "vetro": "w33.png",
+   "fase": "K05",
+   "px": 40,
+   "tono": "candela",
+   "sempre": true,
+   "spenta": false,
+   "dipinto": "d33.png",
+   "maschera": "m33.png"
+  },
+  {
+   "rect": [
+    384,
+    624,
+    4,
+    8
+   ],
+   "vetro": "w34.png",
+   "fase": "C03",
+   "px": 6,
+   "tono": "caldo",
+   "sempre": true,
+   "spenta": false,
+   "dipinto": "d34.png",
+   "maschera": "m34.png"
+  },
+  {
+   "rect": [
+    392,
+    628,
+    8,
+    8
+   ],
+   "vetro": "w35.png",
+   "fase": "C03",
+   "px": 12,
+   "tono": "caldo",
+   "sempre": true,
+   "spenta": false,
+   "dipinto": "d35.png",
+   "maschera": "m35.png"
+  },
+  {
+   "rect": [
+    408,
+    624,
+    8,
+    8
+   ],
+   "vetro": "w36.png",
+   "fase": "C03",
+   "px": 9,
+   "tono": "caldo",
+   "sempre": true,
+   "spenta": false,
+   "dipinto": "d36.png",
+   "maschera": "m36.png"
+  },
+  {
+   "rect": [
+    1156,
+    576,
+    8,
+    4
+   ],
+   "vetro": "w37.png",
+   "fase": "K07",
+   "px": 4,
+   "tono": "caldo",
+   "sempre": false,
+   "spenta": false,
+   "dipinto": "d37.png",
+   "maschera": "m37.png"
+  },
+  {
+   "rect": [
+    1160,
+    576,
+    8,
+    8
+   ],
+   "vetro": "w38.png",
+   "fase": "K07",
+   "px": 5,
+   "tono": "caldo",
+   "sempre": true,
+   "spenta": false,
+   "dipinto": "d38.png",
+   "maschera": "m38.png"
+  },
+  {
+   "rect": [
+    1168,
+    580,
+    4,
+    4
+   ],
+   "vetro": "w39.png",
+   "fase": "K07",
+   "px": 5,
+   "tono": "caldo",
+   "sempre": true,
+   "spenta": false,
+   "dipinto": "d39.png",
+   "maschera": "m39.png"
+  },
+  {
+   "rect": [
+    1172,
+    580,
+    4,
+    8
+   ],
+   "vetro": "w40.png",
+   "fase": "K07",
+   "px": 5,
+   "tono": "caldo",
+   "sempre": true,
+   "spenta": false,
+   "dipinto": "d40.png",
+   "maschera": "m40.png"
+  },
+  {
+   "rect": [
+    1176,
+    584,
+    8,
+    8
+   ],
+   "vetro": "w41.png",
+   "fase": "K07",
+   "px": 6,
+   "tono": "caldo",
+   "sempre": true,
+   "spenta": false,
+   "dipinto": "d41.png",
+   "maschera": "m41.png"
+  },
+  {
+   "rect": [
+    1184,
+    580,
+    8,
+    8
+   ],
+   "vetro": "w42.png",
+   "fase": "K07",
+   "px": 9,
+   "tono": "caldo",
+   "sempre": true,
+   "spenta": false,
+   "dipinto": "d42.png",
+   "maschera": "m42.png"
+  },
+  {
+   "rect": [
+    1192,
+    584,
+    4,
+    4
+   ],
+   "vetro": "w43.png",
+   "fase": "K07",
+   "px": 3,
+   "tono": "caldo",
+   "sempre": false,
+   "spenta": false,
+   "dipinto": "d43.png",
+   "maschera": "m43.png"
+  },
+  {
+   "rect": [
+    1160,
+    588,
+    4,
+    4
+   ],
+   "vetro": "w44.png",
+   "fase": "K07",
+   "px": 2,
+   "tono": "tenda",
+   "sempre": true,
+   "spenta": false,
+   "dipinto": "d44.png",
+   "maschera": "m44.png"
+  },
+  {
+   "rect": [
+    1168,
+    592,
+    4,
+    4
+   ],
+   "vetro": "w45.png",
+   "fase": "K07",
+   "px": 2,
+   "tono": "tenda",
+   "sempre": true,
+   "spenta": false,
+   "dipinto": "d45.png",
+   "maschera": "m45.png"
+  },
+  {
+   "rect": [
+    1176,
+    596,
+    4,
+    4
+   ],
+   "vetro": "w46.png",
+   "fase": "K07",
+   "px": 1,
+   "tono": "tenda",
+   "sempre": true,
+   "spenta": true,
+   "dipinto": "d46.png",
+   "maschera": "m46.png"
+  },
+  {
+   "rect": [
+    1184,
+    596,
+    4,
+    4
+   ],
+   "vetro": "w47.png",
+   "fase": "K07",
+   "px": 1,
+   "tono": "tenda",
+   "sempre": true,
+   "spenta": false,
+   "dipinto": "d47.png",
+   "maschera": "m47.png"
+  },
+  {
+   "rect": [
+    1188,
+    592,
+    4,
+    4
+   ],
+   "vetro": "w48.png",
+   "fase": "K07",
+   "px": 1,
+   "tono": "tenda",
+   "sempre": false,
+   "spenta": true,
+   "dipinto": "d48.png",
+   "maschera": "m48.png"
+  },
+  {
+   "rect": [
+    1192,
+    592,
+    4,
+    4
+   ],
+   "vetro": "w49.png",
+   "fase": "K07",
+   "px": 1,
+   "tono": "tenda",
+   "sempre": false,
+   "spenta": false,
+   "dipinto": "d49.png",
+   "maschera": "m49.png"
+  },
+  {
+   "rect": [
+    1200,
+    496,
+    4,
+    4
+   ],
+   "vetro": "w50.png",
+   "fase": "K08",
+   "px": 3,
+   "tono": "caldo",
+   "sempre": false,
+   "spenta": false,
+   "dipinto": "d50.png",
+   "maschera": "m50.png"
+  },
+  {
+   "rect": [
+    1204,
+    496,
+    4,
+    8
+   ],
+   "vetro": "w51.png",
+   "fase": "K08",
+   "px": 4,
+   "tono": "caldo",
+   "sempre": true,
+   "spenta": false,
+   "dipinto": "d51.png",
+   "maschera": "m51.png"
+  },
+  {
+   "rect": [
+    1208,
+    496,
+    8,
+    8
+   ],
+   "vetro": "w52.png",
+   "fase": "K08",
+   "px": 7,
+   "tono": "caldo",
+   "sempre": true,
+   "spenta": false,
+   "dipinto": "d52.png",
+   "maschera": "m52.png"
+  },
+  {
+   "rect": [
+    1216,
+    496,
+    4,
+    8
+   ],
+   "vetro": "w53.png",
+   "fase": "K08",
+   "px": 4,
+   "tono": "caldo",
+   "sempre": true,
+   "spenta": false,
+   "dipinto": "d53.png",
+   "maschera": "m53.png"
+  },
+  {
+   "rect": [
+    1224,
+    496,
+    4,
+    8
+   ],
+   "vetro": "w54.png",
+   "fase": "K08",
+   "px": 4,
+   "tono": "caldo",
+   "sempre": true,
+   "spenta": false,
+   "dipinto": "d54.png",
+   "maschera": "m54.png"
+  },
+  {
+   "rect": [
+    1220,
+    504,
+    4,
+    4
+   ],
+   "vetro": "w55.png",
+   "fase": "K08",
+   "px": 4,
+   "tono": "tenda",
+   "sempre": false,
+   "spenta": false,
+   "dipinto": "d55.png",
+   "maschera": "m55.png"
+  },
+  {
+   "rect": [
+    532,
+    84,
+    8,
+    8
+   ],
+   "vetro": "w56.png",
+   "fase": "B11",
+   "px": 13,
+   "tono": "candela",
+   "sempre": false,
+   "spenta": true,
+   "dipinto": "d56.png",
+   "maschera": "m56.png"
+  },
+  {
+   "rect": [
+    560,
+    88,
+    8,
+    12
+   ],
+   "vetro": "w57.png",
+   "fase": "B11",
+   "px": 22,
+   "tono": "candela",
+   "sempre": true,
+   "spenta": false,
+   "dipinto": "d57.png",
+   "maschera": "m57.png"
+  },
+  {
+   "rect": [
+    1076,
+    528,
+    16,
+    12
+   ],
+   "vetro": "w58.png",
+   "fase": "K04",
+   "px": 57,
+   "tono": "freddo",
+   "sempre": true,
+   "spenta": false
+  },
+  {
+   "rect": [
+    1108,
+    528,
+    8,
+    12
+   ],
+   "vetro": "w59.png",
+   "fase": "K04",
+   "px": 20,
+   "tono": "freddo",
+   "sempre": true,
+   "spenta": false
+  },
+  {
+   "rect": [
+    936,
+    452,
+    32,
+    28
+   ],
+   "vetro": "w60.png",
+   "fase": "K06",
+   "px": 54,
+   "tono": "proiettore",
+   "sempre": true,
+   "spenta": false
+  },
+  {
+   "rect": [
+    220,
+    204,
+    36,
+    20
+   ],
+   "vetro": "w61.png",
+   "fase": "F03",
+   "px": 146,
+   "tono": "lanterna",
+   "sempre": true,
+   "spenta": false
+  }
+ ],
+ "luce": [
+  {
+   "file": "l00.png",
+   "rect": [
+    648,
+    296,
+    160,
+    108
+   ],
+   "fase": "B06",
+   "finestra": null
+  },
+  {
+   "file": "l01.png",
+   "rect": [
+    704,
+    276,
+    160,
+    112
+   ],
+   "fase": "B06",
+   "finestra": null
+  },
+  {
+   "file": "l02.png",
+   "rect": [
+    756,
+    296,
+    160,
+    108
+   ],
+   "fase": "B06",
+   "finestra": null
+  },
+  {
+   "file": "l03.png",
+   "rect": [
+    644,
+    340,
+    160,
+    108
+   ],
+   "fase": "B06",
+   "finestra": null
+  },
+  {
+   "file": "l04.png",
+   "rect": [
+    768,
+    336,
+    152,
+    104
+   ],
+   "fase": "B06",
+   "finestra": null
+  },
+  {
+   "file": "l05.png",
+   "rect": [
+    628,
+    552,
+    156,
+    112
+   ],
+   "fase": "K08",
+   "finestra": null
+  },
+  {
+   "file": "l06.png",
+   "rect": [
+    800,
+    568,
+    152,
+    120
+   ],
+   "fase": "K08",
+   "finestra": null
+  },
+  {
+   "file": "l07.png",
+   "rect": [
+    128,
+    464,
+    160,
+    112
+   ],
+   "fase": "F05",
+   "finestra": null
+  },
+  {
+   "file": "l08.png",
+   "rect": [
+    536,
+    536,
+    92,
+    64
+   ],
+   "fase": "C01",
+   "finestra": null
+  },
+  {
+   "file": "l09.png",
+   "rect": [
+    536,
+    596,
+    60,
+    44
+   ],
+   "fase": "C07",
+   "finestra": null
+  },
+  {
+   "file": "l10.png",
+   "rect": [
+    824,
+    448,
+    304,
+    232
+   ],
+   "fase": "K06",
+   "finestra": null
+  },
+  {
+   "file": "l11.png",
+   "rect": [
+    192,
+    184,
+    100,
+    80
+   ],
+   "fase": "F03",
+   "finestra": null
+  },
+  {
+   "file": "l12.png",
+   "rect": [
+    136,
+    144,
+    32,
+    24
+   ],
+   "fase": "F07",
+   "finestra": null
+  },
+  {
+   "file": "l13.png",
+   "rect": [
+    88,
+    208,
+    32,
+    24
+   ],
+   "fase": "F07",
+   "finestra": null
+  },
+  {
+   "file": "l14.png",
+   "rect": [
+    36,
+    276,
+    32,
+    28
+   ],
+   "fase": "F07",
+   "finestra": null
+  },
+  {
+   "file": "l15.png",
+   "rect": [
+    1172,
+    544,
+    12,
+    8
+   ],
+   "fase": "K07",
+   "finestra": null
+  },
+  {
+   "file": "l16.png",
+   "rect": [
+    1112,
+    304,
+    44,
+    32
+   ],
+   "fase": "B08",
+   "finestra": null
+  },
+  {
+   "file": "l17.png",
+   "rect": [
+    1076,
+    328,
+    44,
+    32
+   ],
+   "fase": "B08",
+   "finestra": null
+  },
+  {
+   "file": "l18.png",
+   "rect": [
+    1116,
+    344,
+    44,
+    32
+   ],
+   "fase": "B08",
+   "finestra": null
+  },
+  {
+   "file": "f00.png",
+   "rect": [
+    468,
+    256,
+    48,
+    56
+   ],
+   "fase": 0,
+   "finestra": 0
+  },
+  {
+   "file": "f01.png",
+   "rect": [
+    512,
+    232,
+    48,
+    56
+   ],
+   "fase": 0,
+   "finestra": 1
+  },
+  {
+   "file": "f02.png",
+   "rect": [
+    244,
+    308,
+    52,
+    64
+   ],
+   "fase": "F02",
+   "finestra": 2
+  },
+  {
+   "file": "f03.png",
+   "rect": [
+    648,
+    136,
+    56,
+    56
+   ],
+   "fase": "B03",
+   "finestra": 3
+  },
+  {
+   "file": "f04.png",
+   "rect": [
+    644,
+    168,
+    52,
+    72
+   ],
+   "fase": "B03",
+   "finestra": 4
+  },
+  {
+   "file": "f05.png",
+   "rect": [
+    676,
+    184,
+    60,
+    72
+   ],
+   "fase": "B03",
+   "finestra": 5
+  },
+  {
+   "file": "f06.png",
+   "rect": [
+    676,
+    228,
+    56,
+    64
+   ],
+   "fase": "B03",
+   "finestra": 6
+  },
+  {
+   "file": "f07.png",
+   "rect": [
+    724,
+    152,
+    52,
+    56
+   ],
+   "fase": "B03",
+   "finestra": 7
+  },
+  {
+   "file": "f08.png",
+   "rect": [
+    720,
+    172,
+    64,
+    76
+   ],
+   "fase": "B03",
+   "finestra": 8
+  },
+  {
+   "file": "f09.png",
+   "rect": [
+    580,
+    272,
+    56,
+    56
+   ],
+   "fase": "B05",
+   "finestra": 9
+  },
+  {
+   "file": "f10.png",
+   "rect": [
+    544,
+    288,
+    52,
+    64
+   ],
+   "fase": "B05",
+   "finestra": 10
+  },
+  {
+   "file": "f11.png",
+   "rect": [
+    544,
+    320,
+    52,
+    64
+   ],
+   "fase": "B05",
+   "finestra": 11
+  },
+  {
+   "file": "f12.png",
+   "rect": [
+    584,
+    308,
+    56,
+    64
+   ],
+   "fase": "B05",
+   "finestra": 12
+  },
+  {
+   "file": "f13.png",
+   "rect": [
+    584,
+    340,
+    56,
+    64
+   ],
+   "fase": "B05",
+   "finestra": 13
+  },
+  {
+   "file": "f14.png",
+   "rect": [
+    632,
+    276,
+    48,
+    48
+   ],
+   "fase": "B05",
+   "finestra": 14
+  },
+  {
+   "file": "f15.png",
+   "rect": [
+    628,
+    300,
+    60,
+    60
+   ],
+   "fase": "B05",
+   "finestra": 15
+  },
+  {
+   "file": "f16.png",
+   "rect": [
+    628,
+    332,
+    60,
+    60
+   ],
+   "fase": "B05",
+   "finestra": 16
+  },
+  {
+   "file": "f17.png",
+   "rect": [
+    1000,
+    104,
+    48,
+    60
+   ],
+   "fase": "B09",
+   "finestra": 17
+  },
+  {
+   "file": "f18.png",
+   "rect": [
+    1000,
+    136,
+    48,
+    56
+   ],
+   "fase": "B09",
+   "finestra": 18
+  },
+  {
+   "file": "f19.png",
+   "rect": [
+    1032,
+    124,
+    56,
+    56
+   ],
+   "fase": "B09",
+   "finestra": 19
+  },
+  {
+   "file": "f20.png",
+   "rect": [
+    1032,
+    152,
+    56,
+    60
+   ],
+   "fase": "B09",
+   "finestra": 20
+  },
+  {
+   "file": "f21.png",
+   "rect": [
+    1076,
+    116,
+    52,
+    60
+   ],
+   "fase": "B09",
+   "finestra": 21
+  },
+  {
+   "file": "f22.png",
+   "rect": [
+    1076,
+    144,
+    52,
+    56
+   ],
+   "fase": "B09",
+   "finestra": 22
+  },
+  {
+   "file": "f23.png",
+   "rect": [
+    1024,
+    220,
+    48,
+    56
+   ],
+   "fase": "B08",
+   "finestra": 23
+  },
+  {
+   "file": "f24.png",
+   "rect": [
+    1052,
+    232,
+    52,
+    56
+   ],
+   "fase": "B08",
+   "finestra": 24
+  },
+  {
+   "file": "f25.png",
+   "rect": [
+    1072,
+    220,
+    52,
+    56
+   ],
+   "fase": "B08",
+   "finestra": 25
+  },
+  {
+   "file": "f26.png",
+   "rect": [
+    1088,
+    208,
+    52,
+    56
+   ],
+   "fase": "B08",
+   "finestra": 26
+  },
+  {
+   "file": "f27.png",
+   "rect": [
+    1048,
+    260,
+    72,
+    76
+   ],
+   "fase": "B08",
+   "finestra": 27
+  },
+  {
+   "file": "f28.png",
+   "rect": [
+    1088,
+    248,
+    60,
+    64
+   ],
+   "fase": "B08",
+   "finestra": 28
+  },
+  {
+   "file": "f29.png",
+   "rect": [
+    820,
+    432,
+    52,
+    48
+   ],
+   "fase": "B12",
+   "finestra": 29
+  },
+  {
+   "file": "f30.png",
+   "rect": [
+    856,
+    448,
+    56,
+    64
+   ],
+   "fase": "B12",
+   "finestra": 30
+  },
+  {
+   "file": "f31.png",
+   "rect": [
+    880,
+    440,
+    52,
+    56
+   ],
+   "fase": "B12",
+   "finestra": 31
+  },
+  {
+   "file": "f32.png",
+   "rect": [
+    448,
+    464,
+    56,
+    52
+   ],
+   "fase": "B10",
+   "finestra": 32
+  },
+  {
+   "file": "f33.png",
+   "rect": [
+    740,
+    592,
+    52,
+    64
+   ],
+   "fase": "K05",
+   "finestra": 33
+  },
+  {
+   "file": "f34.png",
+   "rect": [
+    360,
+    616,
+    48,
+    44
+   ],
+   "fase": "C03",
+   "finestra": 34
+  },
+  {
+   "file": "f35.png",
+   "rect": [
+    372,
+    616,
+    48,
+    48
+   ],
+   "fase": "C03",
+   "finestra": 35
+  },
+  {
+   "file": "f36.png",
+   "rect": [
+    388,
+    616,
+    48,
+    44
+   ],
+   "fase": "C03",
+   "finestra": 36
+  },
+  {
+   "file": "f37.png",
+   "rect": [
+    1136,
+    564,
+    48,
+    48
+   ],
+   "fase": "K07",
+   "finestra": 37
+  },
+  {
+   "file": "f38.png",
+   "rect": [
+    1140,
+    568,
+    48,
+    44
+   ],
+   "fase": "K07",
+   "finestra": 38
+  },
+  {
+   "file": "f39.png",
+   "rect": [
+    1144,
+    568,
+    48,
+    44
+   ],
+   "fase": "K07",
+   "finestra": 39
+  },
+  {
+   "file": "f40.png",
+   "rect": [
+    1152,
+    572,
+    48,
+    44
+   ],
+   "fase": "K07",
+   "finestra": 40
+  },
+  {
+   "file": "f41.png",
+   "rect": [
+    1156,
+    576,
+    48,
+    48
+   ],
+   "fase": "K07",
+   "finestra": 41
+  },
+  {
+   "file": "f42.png",
+   "rect": [
+    1160,
+    572,
+    52,
+    44
+   ],
+   "fase": "K07",
+   "finestra": 42
+  },
+  {
+   "file": "f43.png",
+   "rect": [
+    1172,
+    576,
+    44,
+    40
+   ],
+   "fase": "K07",
+   "finestra": 43
+  },
+  {
+   "file": "f44.png",
+   "rect": [
+    1140,
+    580,
+    48,
+    44
+   ],
+   "fase": "K07",
+   "finestra": 44
+  },
+  {
+   "file": "f45.png",
+   "rect": [
+    1148,
+    584,
+    44,
+    44
+   ],
+   "fase": "K07",
+   "finestra": 45
+  },
+  {
+   "file": "f46.png",
+   "rect": [
+    1156,
+    584,
+    44,
+    44
+   ],
+   "fase": "K07",
+   "finestra": 46
+  },
+  {
+   "file": "f47.png",
+   "rect": [
+    1168,
+    584,
+    40,
+    44
+   ],
+   "fase": "K07",
+   "finestra": 47
+  },
+  {
+   "file": "f48.png",
+   "rect": [
+    1168,
+    584,
+    48,
+    44
+   ],
+   "fase": "K07",
+   "finestra": 48
+  },
+  {
+   "file": "f49.png",
+   "rect": [
+    1172,
+    580,
+    44,
+    44
+   ],
+   "fase": "K07",
+   "finestra": 49
+  },
+  {
+   "file": "f50.png",
+   "rect": [
+    1184,
+    484,
+    40,
+    48
+   ],
+   "fase": "K08",
+   "finestra": 50
+  },
+  {
+   "file": "f51.png",
+   "rect": [
+    1184,
+    488,
+    48,
+    44
+   ],
+   "fase": "K08",
+   "finestra": 51
+  },
+  {
+   "file": "f52.png",
+   "rect": [
+    1188,
+    488,
+    48,
+    48
+   ],
+   "fase": "K08",
+   "finestra": 52
+  },
+  {
+   "file": "f53.png",
+   "rect": [
+    1196,
+    488,
+    44,
+    44
+   ],
+   "fase": "K08",
+   "finestra": 53
+  },
+  {
+   "file": "f54.png",
+   "rect": [
+    1204,
+    488,
+    44,
+    44
+   ],
+   "fase": "K08",
+   "finestra": 54
+  },
+  {
+   "file": "f55.png",
+   "rect": [
+    1200,
+    496,
+    48,
+    40
+   ],
+   "fase": "K08",
+   "finestra": 55
+  },
+  {
+   "file": "f56.png",
+   "rect": [
+    512,
+    72,
+    48,
+    52
+   ],
+   "fase": "B11",
+   "finestra": 56
+  },
+  {
+   "file": "f57.png",
+   "rect": [
+    536,
+    80,
+    56,
+    52
+   ],
+   "fase": "B11",
+   "finestra": 57
+  },
+  {
+   "file": "f58.png",
+   "rect": [
+    1056,
+    516,
+    64,
+    60
+   ],
+   "fase": "K04",
+   "finestra": 58
+  }
+ ],
+ "riflessi": [
+  {
+   "file": [
+    "r00_0.png",
+    "r00_1.png",
+    "r00_2.png",
+    "r00_3.png"
+   ],
+   "togli": [
+    "t00_0.png",
+    "t00_1.png",
+    "t00_2.png",
+    "t00_3.png"
+   ],
+   "rect": [
+    680,
+    680,
+    40,
+    40
+   ],
+   "fase": "K08"
+  },
+  {
+   "file": [
+    "r01_0.png",
+    "r01_1.png",
+    "r01_2.png",
+    "r01_3.png"
+   ],
+   "togli": [
+    "t01_0.png",
+    "t01_1.png",
+    "t01_2.png",
+    "t01_3.png"
+   ],
+   "rect": [
+    856,
+    680,
+    40,
+    40
+   ],
+   "fase": "K08"
+  },
+  {
+   "file": [
+    "r02_0.png",
+    "r02_1.png",
+    "r02_2.png",
+    "r02_3.png"
+   ],
+   "togli": [
+    "t02_0.png",
+    "t02_1.png",
+    "t02_2.png",
+    "t02_3.png"
+   ],
+   "rect": [
+    544,
+    656,
+    40,
+    40
+   ],
+   "fase": "C07"
+  },
+  {
+   "file": [
+    "r03_0.png",
+    "r03_1.png",
+    "r03_2.png",
+    "r03_3.png"
+   ],
+   "togli": [
+    "t03_0.png",
+    "t03_1.png",
+    "t03_2.png",
+    "t03_3.png"
+   ],
+   "rect": [
+    136,
+    192,
+    32,
+    32
+   ],
+   "fase": "F07"
+  },
+  {
+   "file": [
+    "r04_0.png",
+    "r04_1.png",
+    "r04_2.png",
+    "r04_3.png"
+   ],
+   "togli": [
+    "t04_0.png",
+    "t04_1.png",
+    "t04_2.png",
+    "t04_3.png"
+   ],
+   "rect": [
+    88,
+    264,
+    32,
+    32
+   ],
+   "fase": "F07"
+  },
+  {
+   "file": [
+    "r05_0.png",
+    "r05_1.png",
+    "r05_2.png",
+    "r05_3.png"
+   ],
+   "togli": [
+    "t05_0.png",
+    "t05_1.png",
+    "t05_2.png",
+    "t05_3.png"
+   ],
+   "rect": [
+    32,
+    336,
+    32,
+    40
+   ],
+   "fase": "F07"
+  },
+  {
+   "file": [
+    "r06_0.png",
+    "r06_1.png",
+    "r06_2.png",
+    "r06_3.png"
+   ],
+   "togli": [
+    "t06_0.png",
+    "t06_1.png",
+    "t06_2.png",
+    "t06_3.png"
+   ],
+   "rect": [
+    376,
+    680,
+    40,
+    32
+   ],
+   "fase": "C03"
+  },
+  {
+   "file": [
+    "r07_0.png",
+    "r07_1.png",
+    "r07_2.png",
+    "r07_3.png"
+   ],
+   "togli": [
+    "t07_0.png",
+    "t07_1.png",
+    "t07_2.png",
+    "t07_3.png"
+   ],
+   "rect": [
+    1152,
+    648,
+    40,
+    40
+   ],
+   "fase": "K07"
+  },
+  {
+   "file": [
+    "r08_0.png",
+    "r08_1.png",
+    "r08_2.png",
+    "r08_3.png"
+   ],
+   "togli": [
+    "t08_0.png",
+    "t08_1.png",
+    "t08_2.png",
+    "t08_3.png"
+   ],
+   "rect": [
+    1192,
+    528,
+    40,
+    40
+   ],
+   "fase": "K08"
+  },
+  {
+   "file": [
+    "r09_0.png",
+    "r09_1.png",
+    "r09_2.png",
+    "r09_3.png"
+   ],
+   "togli": [
+    "t09_0.png",
+    "t09_1.png",
+    "t09_2.png",
+    "t09_3.png"
+   ],
+   "rect": [
+    752,
+    376,
+    32,
+    16
+   ],
+   "fase": "B06"
+  },
+  {
+   "file": [
+    "r10_0.png",
+    "r10_1.png",
+    "r10_2.png",
+    "r10_3.png"
+   ],
+   "togli": [
+    "t10_0.png",
+    "t10_1.png",
+    "t10_2.png",
+    "t10_3.png"
+   ],
+   "rect": [
+    776,
+    376,
+    32,
+    8
+   ],
+   "fase": "B06"
+  },
+  {
+   "file": [
+    "r11_0.png",
+    "r11_1.png",
+    "r11_2.png",
+    "r11_3.png"
+   ],
+   "togli": [
+    "t11_0.png",
+    "t11_1.png",
+    "t11_2.png",
+    "t11_3.png"
+   ],
+   "rect": [
+    768,
+    384,
+    32,
+    16
+   ],
+   "fase": "B06"
+  }
+ ],
+ "luce_mult": [
+  {
+   "file": "m12.png",
+   "rect": [
+    144,
+    144,
+    24,
+    24
+   ],
+   "fase": "F07"
+  },
+  {
+   "file": "m13.png",
+   "rect": [
+    96,
+    208,
+    20,
+    24
+   ],
+   "fase": "F07"
+  }
+ ],
+ "mare": [
+  [
+   0.0,
+   0.0
+  ],
+  [
+   16.0,
+   0.0
+  ],
+  [
+   32.0,
+   0.0
+  ],
+  [
+   48.0,
+   0.0
+  ],
+  [
+   64.0,
+   0.0
+  ],
+  [
+   80.0,
+   0.0
+  ],
+  [
+   96.0,
+   0.0
+  ],
+  [
+   112.0,
+   0.0
+  ],
+  [
+   128.0,
+   0.0
+  ],
+  [
+   144.0,
+   0.0
+  ],
+  [
+   160.0,
+   0.0
+  ],
+  [
+   176.0,
+   0.0
+  ],
+  [
+   192.0,
+   0.0
+  ],
+  [
+   208.0,
+   0.0
+  ],
+  [
+   224.0,
+   0.0
+  ],
+  [
+   240.0,
+   0.0
+  ],
+  [
+   256.0,
+   0.0
+  ],
+  [
+   272.0,
+   0.0
+  ],
+  [
+   288.0,
+   0.0
+  ],
+  [
+   304.0,
+   0.0
+  ],
+  [
+   320.0,
+   0.0
+  ],
+  [
+   336.0,
+   0.0
+  ],
+  [
+   352.0,
+   0.0
+  ],
+  [
+   368.0,
+   0.0
+  ],
+  [
+   384.0,
+   0.0
+  ],
+  [
+   400.0,
+   0.0
+  ],
+  [
+   416.0,
+   0.0
+  ],
+  [
+   432.0,
+   0.0
+  ],
+  [
+   448.0,
+   0.0
+  ],
+  [
+   464.0,
+   0.0
+  ],
+  [
+   480.0,
+   0.0
+  ],
+  [
+   496.0,
+   0.0
+  ],
+  [
+   512.0,
+   0.0
+  ],
+  [
+   528.0,
+   0.0
+  ],
+  [
+   544.0,
+   0.0
+  ],
+  [
+   560.0,
+   0.0
+  ],
+  [
+   576.0,
+   0.0
+  ],
+  [
+   592.0,
+   0.0
+  ],
+  [
+   992.0,
+   0.0
+  ],
+  [
+   1008.0,
+   0.0
+  ],
+  [
+   1024.0,
+   0.0
+  ],
+  [
+   1040.0,
+   0.0
+  ],
+  [
+   1056.0,
+   0.0
+  ],
+  [
+   1072.0,
+   0.0
+  ],
+  [
+   1088.0,
+   0.0
+  ],
+  [
+   1104.0,
+   0.0
+  ],
+  [
+   1120.0,
+   0.0
+  ],
+  [
+   1136.0,
+   0.0
+  ],
+  [
+   1152.0,
+   0.0
+  ],
+  [
+   1168.0,
+   0.0
+  ],
+  [
+   1184.0,
+   0.0
+  ],
+  [
+   1200.0,
+   0.0
+  ],
+  [
+   1216.0,
+   0.0
+  ],
+  [
+   1232.0,
+   0.0
+  ],
+  [
+   1248.0,
+   0.0
+  ],
+  [
+   1264.0,
+   0.0
+  ],
+  [
+   0.0,
+   16.0
+  ],
+  [
+   16.0,
+   16.0
+  ],
+  [
+   32.0,
+   16.0
+  ],
+  [
+   48.0,
+   16.0
+  ],
+  [
+   64.0,
+   16.0
+  ],
+  [
+   80.0,
+   16.0
+  ],
+  [
+   96.0,
+   16.0
+  ],
+  [
+   112.0,
+   16.0
+  ],
+  [
+   128.0,
+   16.0
+  ],
+  [
+   144.0,
+   16.0
+  ],
+  [
+   160.0,
+   16.0
+  ],
+  [
+   176.0,
+   16.0
+  ],
+  [
+   192.0,
+   16.0
+  ],
+  [
+   208.0,
+   16.0
+  ],
+  [
+   224.0,
+   16.0
+  ],
+  [
+   240.0,
+   16.0
+  ],
+  [
+   256.0,
+   16.0
+  ],
+  [
+   272.0,
+   16.0
+  ],
+  [
+   288.0,
+   16.0
+  ],
+  [
+   304.0,
+   16.0
+  ],
+  [
+   320.0,
+   16.0
+  ],
+  [
+   336.0,
+   16.0
+  ],
+  [
+   352.0,
+   16.0
+  ],
+  [
+   368.0,
+   16.0
+  ],
+  [
+   384.0,
+   16.0
+  ],
+  [
+   400.0,
+   16.0
+  ],
+  [
+   416.0,
+   16.0
+  ],
+  [
+   432.0,
+   16.0
+  ],
+  [
+   448.0,
+   16.0
+  ],
+  [
+   464.0,
+   16.0
+  ],
+  [
+   480.0,
+   16.0
+  ],
+  [
+   496.0,
+   16.0
+  ],
+  [
+   512.0,
+   16.0
+  ],
+  [
+   528.0,
+   16.0
+  ],
+  [
+   544.0,
+   16.0
+  ],
+  [
+   560.0,
+   16.0
+  ],
+  [
+   1024.0,
+   16.0
+  ],
+  [
+   1040.0,
+   16.0
+  ],
+  [
+   1056.0,
+   16.0
+  ],
+  [
+   1072.0,
+   16.0
+  ],
+  [
+   1088.0,
+   16.0
+  ],
+  [
+   1104.0,
+   16.0
+  ],
+  [
+   1120.0,
+   16.0
+  ],
+  [
+   1136.0,
+   16.0
+  ],
+  [
+   1152.0,
+   16.0
+  ],
+  [
+   1168.0,
+   16.0
+  ],
+  [
+   1184.0,
+   16.0
+  ],
+  [
+   1200.0,
+   16.0
+  ],
+  [
+   1216.0,
+   16.0
+  ],
+  [
+   1232.0,
+   16.0
+  ],
+  [
+   1248.0,
+   16.0
+  ],
+  [
+   1264.0,
+   16.0
+  ],
+  [
+   0.0,
+   32.0
+  ],
+  [
+   16.0,
+   32.0
+  ],
+  [
+   32.0,
+   32.0
+  ],
+  [
+   48.0,
+   32.0
+  ],
+  [
+   64.0,
+   32.0
+  ],
+  [
+   80.0,
+   32.0
+  ],
+  [
+   96.0,
+   32.0
+  ],
+  [
+   112.0,
+   32.0
+  ],
+  [
+   128.0,
+   32.0
+  ],
+  [
+   144.0,
+   32.0
+  ],
+  [
+   160.0,
+   32.0
+  ],
+  [
+   176.0,
+   32.0
+  ],
+  [
+   192.0,
+   32.0
+  ],
+  [
+   208.0,
+   32.0
+  ],
+  [
+   224.0,
+   32.0
+  ],
+  [
+   240.0,
+   32.0
+  ],
+  [
+   256.0,
+   32.0
+  ],
+  [
+   272.0,
+   32.0
+  ],
+  [
+   288.0,
+   32.0
+  ],
+  [
+   304.0,
+   32.0
+  ],
+  [
+   320.0,
+   32.0
+  ],
+  [
+   336.0,
+   32.0
+  ],
+  [
+   352.0,
+   32.0
+  ],
+  [
+   368.0,
+   32.0
+  ],
+  [
+   384.0,
+   32.0
+  ],
+  [
+   400.0,
+   32.0
+  ],
+  [
+   416.0,
+   32.0
+  ],
+  [
+   432.0,
+   32.0
+  ],
+  [
+   448.0,
+   32.0
+  ],
+  [
+   464.0,
+   32.0
+  ],
+  [
+   480.0,
+   32.0
+  ],
+  [
+   496.0,
+   32.0
+  ],
+  [
+   1040.0,
+   32.0
+  ],
+  [
+   1056.0,
+   32.0
+  ],
+  [
+   1072.0,
+   32.0
+  ],
+  [
+   1120.0,
+   32.0
+  ],
+  [
+   1136.0,
+   32.0
+  ],
+  [
+   1152.0,
+   32.0
+  ],
+  [
+   1168.0,
+   32.0
+  ],
+  [
+   1184.0,
+   32.0
+  ],
+  [
+   1200.0,
+   32.0
+  ],
+  [
+   1216.0,
+   32.0
+  ],
+  [
+   1232.0,
+   32.0
+  ],
+  [
+   1248.0,
+   32.0
+  ],
+  [
+   1264.0,
+   32.0
+  ],
+  [
+   0.0,
+   48.0
+  ],
+  [
+   16.0,
+   48.0
+  ],
+  [
+   32.0,
+   48.0
+  ],
+  [
+   48.0,
+   48.0
+  ],
+  [
+   64.0,
+   48.0
+  ],
+  [
+   80.0,
+   48.0
+  ],
+  [
+   96.0,
+   48.0
+  ],
+  [
+   112.0,
+   48.0
+  ],
+  [
+   128.0,
+   48.0
+  ],
+  [
+   144.0,
+   48.0
+  ],
+  [
+   160.0,
+   48.0
+  ],
+  [
+   176.0,
+   48.0
+  ],
+  [
+   192.0,
+   48.0
+  ],
+  [
+   208.0,
+   48.0
+  ],
+  [
+   224.0,
+   48.0
+  ],
+  [
+   240.0,
+   48.0
+  ],
+  [
+   256.0,
+   48.0
+  ],
+  [
+   272.0,
+   48.0
+  ],
+  [
+   288.0,
+   48.0
+  ],
+  [
+   304.0,
+   48.0
+  ],
+  [
+   320.0,
+   48.0
+  ],
+  [
+   336.0,
+   48.0
+  ],
+  [
+   352.0,
+   48.0
+  ],
+  [
+   368.0,
+   48.0
+  ],
+  [
+   384.0,
+   48.0
+  ],
+  [
+   1152.0,
+   48.0
+  ],
+  [
+   1168.0,
+   48.0
+  ],
+  [
+   1184.0,
+   48.0
+  ],
+  [
+   1200.0,
+   48.0
+  ],
+  [
+   1216.0,
+   48.0
+  ],
+  [
+   1232.0,
+   48.0
+  ],
+  [
+   1248.0,
+   48.0
+  ],
+  [
+   1264.0,
+   48.0
+  ],
+  [
+   0.0,
+   64.0
+  ],
+  [
+   16.0,
+   64.0
+  ],
+  [
+   32.0,
+   64.0
+  ],
+  [
+   48.0,
+   64.0
+  ],
+  [
+   64.0,
+   64.0
+  ],
+  [
+   80.0,
+   64.0
+  ],
+  [
+   96.0,
+   64.0
+  ],
+  [
+   112.0,
+   64.0
+  ],
+  [
+   128.0,
+   64.0
+  ],
+  [
+   144.0,
+   64.0
+  ],
+  [
+   160.0,
+   64.0
+  ],
+  [
+   176.0,
+   64.0
+  ],
+  [
+   192.0,
+   64.0
+  ],
+  [
+   208.0,
+   64.0
+  ],
+  [
+   224.0,
+   64.0
+  ],
+  [
+   240.0,
+   64.0
+  ],
+  [
+   256.0,
+   64.0
+  ],
+  [
+   272.0,
+   64.0
+  ],
+  [
+   288.0,
+   64.0
+  ],
+  [
+   304.0,
+   64.0
+  ],
+  [
+   320.0,
+   64.0
+  ],
+  [
+   336.0,
+   64.0
+  ],
+  [
+   352.0,
+   64.0
+  ],
+  [
+   368.0,
+   64.0
+  ],
+  [
+   1168.0,
+   64.0
+  ],
+  [
+   1184.0,
+   64.0
+  ],
+  [
+   1200.0,
+   64.0
+  ],
+  [
+   1216.0,
+   64.0
+  ],
+  [
+   1232.0,
+   64.0
+  ],
+  [
+   1248.0,
+   64.0
+  ],
+  [
+   1264.0,
+   64.0
+  ],
+  [
+   0.0,
+   80.0
+  ],
+  [
+   16.0,
+   80.0
+  ],
+  [
+   32.0,
+   80.0
+  ],
+  [
+   48.0,
+   80.0
+  ],
+  [
+   64.0,
+   80.0
+  ],
+  [
+   80.0,
+   80.0
+  ],
+  [
+   96.0,
+   80.0
+  ],
+  [
+   112.0,
+   80.0
+  ],
+  [
+   128.0,
+   80.0
+  ],
+  [
+   144.0,
+   80.0
+  ],
+  [
+   160.0,
+   80.0
+  ],
+  [
+   176.0,
+   80.0
+  ],
+  [
+   192.0,
+   80.0
+  ],
+  [
+   208.0,
+   80.0
+  ],
+  [
+   224.0,
+   80.0
+  ],
+  [
+   240.0,
+   80.0
+  ],
+  [
+   256.0,
+   80.0
+  ],
+  [
+   272.0,
+   80.0
+  ],
+  [
+   288.0,
+   80.0
+  ],
+  [
+   304.0,
+   80.0
+  ],
+  [
+   320.0,
+   80.0
+  ],
+  [
+   336.0,
+   80.0
+  ],
+  [
+   352.0,
+   80.0
+  ],
+  [
+   1184.0,
+   80.0
+  ],
+  [
+   1200.0,
+   80.0
+  ],
+  [
+   1216.0,
+   80.0
+  ],
+  [
+   1232.0,
+   80.0
+  ],
+  [
+   1248.0,
+   80.0
+  ],
+  [
+   1264.0,
+   80.0
+  ],
+  [
+   0.0,
+   96.0
+  ],
+  [
+   16.0,
+   96.0
+  ],
+  [
+   32.0,
+   96.0
+  ],
+  [
+   48.0,
+   96.0
+  ],
+  [
+   64.0,
+   96.0
+  ],
+  [
+   80.0,
+   96.0
+  ],
+  [
+   96.0,
+   96.0
+  ],
+  [
+   112.0,
+   96.0
+  ],
+  [
+   128.0,
+   96.0
+  ],
+  [
+   144.0,
+   96.0
+  ],
+  [
+   160.0,
+   96.0
+  ],
+  [
+   176.0,
+   96.0
+  ],
+  [
+   192.0,
+   96.0
+  ],
+  [
+   208.0,
+   96.0
+  ],
+  [
+   224.0,
+   96.0
+  ],
+  [
+   240.0,
+   96.0
+  ],
+  [
+   256.0,
+   96.0
+  ],
+  [
+   272.0,
+   96.0
+  ],
+  [
+   288.0,
+   96.0
+  ],
+  [
+   304.0,
+   96.0
+  ],
+  [
+   320.0,
+   96.0
+  ],
+  [
+   336.0,
+   96.0
+  ],
+  [
+   1200.0,
+   96.0
+  ],
+  [
+   1216.0,
+   96.0
+  ],
+  [
+   1232.0,
+   96.0
+  ],
+  [
+   1248.0,
+   96.0
+  ],
+  [
+   1264.0,
+   96.0
+  ],
+  [
+   0.0,
+   112.0
+  ],
+  [
+   16.0,
+   112.0
+  ],
+  [
+   32.0,
+   112.0
+  ],
+  [
+   48.0,
+   112.0
+  ],
+  [
+   64.0,
+   112.0
+  ],
+  [
+   80.0,
+   112.0
+  ],
+  [
+   96.0,
+   112.0
+  ],
+  [
+   112.0,
+   112.0
+  ],
+  [
+   128.0,
+   112.0
+  ],
+  [
+   144.0,
+   112.0
+  ],
+  [
+   160.0,
+   112.0
+  ],
+  [
+   176.0,
+   112.0
+  ],
+  [
+   192.0,
+   112.0
+  ],
+  [
+   208.0,
+   112.0
+  ],
+  [
+   224.0,
+   112.0
+  ],
+  [
+   240.0,
+   112.0
+  ],
+  [
+   256.0,
+   112.0
+  ],
+  [
+   272.0,
+   112.0
+  ],
+  [
+   288.0,
+   112.0
+  ],
+  [
+   304.0,
+   112.0
+  ],
+  [
+   320.0,
+   112.0
+  ],
+  [
+   336.0,
+   112.0
+  ],
+  [
+   1216.0,
+   112.0
+  ],
+  [
+   1232.0,
+   112.0
+  ],
+  [
+   1248.0,
+   112.0
+  ],
+  [
+   1264.0,
+   112.0
+  ],
+  [
+   0.0,
+   128.0
+  ],
+  [
+   16.0,
+   128.0
+  ],
+  [
+   32.0,
+   128.0
+  ],
+  [
+   48.0,
+   128.0
+  ],
+  [
+   64.0,
+   128.0
+  ],
+  [
+   80.0,
+   128.0
+  ],
+  [
+   96.0,
+   128.0
+  ],
+  [
+   112.0,
+   128.0
+  ],
+  [
+   128.0,
+   128.0
+  ],
+  [
+   144.0,
+   128.0
+  ],
+  [
+   160.0,
+   128.0
+  ],
+  [
+   176.0,
+   128.0
+  ],
+  [
+   192.0,
+   128.0
+  ],
+  [
+   208.0,
+   128.0
+  ],
+  [
+   272.0,
+   128.0
+  ],
+  [
+   288.0,
+   128.0
+  ],
+  [
+   304.0,
+   128.0
+  ],
+  [
+   320.0,
+   128.0
+  ],
+  [
+   336.0,
+   128.0
+  ],
+  [
+   1216.0,
+   128.0
+  ],
+  [
+   1232.0,
+   128.0
+  ],
+  [
+   1248.0,
+   128.0
+  ],
+  [
+   1264.0,
+   128.0
+  ],
+  [
+   0.0,
+   144.0
+  ],
+  [
+   16.0,
+   144.0
+  ],
+  [
+   32.0,
+   144.0
+  ],
+  [
+   48.0,
+   144.0
+  ],
+  [
+   64.0,
+   144.0
+  ],
+  [
+   80.0,
+   144.0
+  ],
+  [
+   96.0,
+   144.0
+  ],
+  [
+   112.0,
+   144.0
+  ],
+  [
+   128.0,
+   144.0
+  ],
+  [
+   144.0,
+   144.0
+  ],
+  [
+   160.0,
+   144.0
+  ],
+  [
+   176.0,
+   144.0
+  ],
+  [
+   192.0,
+   144.0
+  ],
+  [
+   288.0,
+   144.0
+  ],
+  [
+   304.0,
+   144.0
+  ],
+  [
+   320.0,
+   144.0
+  ],
+  [
+   1216.0,
+   144.0
+  ],
+  [
+   1232.0,
+   144.0
+  ],
+  [
+   1248.0,
+   144.0
+  ],
+  [
+   1264.0,
+   144.0
+  ],
+  [
+   0.0,
+   160.0
+  ],
+  [
+   16.0,
+   160.0
+  ],
+  [
+   32.0,
+   160.0
+  ],
+  [
+   48.0,
+   160.0
+  ],
+  [
+   64.0,
+   160.0
+  ],
+  [
+   80.0,
+   160.0
+  ],
+  [
+   96.0,
+   160.0
+  ],
+  [
+   112.0,
+   160.0
+  ],
+  [
+   128.0,
+   160.0
+  ],
+  [
+   144.0,
+   160.0
+  ],
+  [
+   160.0,
+   160.0
+  ],
+  [
+   176.0,
+   160.0
+  ],
+  [
+   304.0,
+   160.0
+  ],
+  [
+   1232.0,
+   160.0
+  ],
+  [
+   1248.0,
+   160.0
+  ],
+  [
+   1264.0,
+   160.0
+  ],
+  [
+   0.0,
+   176.0
+  ],
+  [
+   16.0,
+   176.0
+  ],
+  [
+   32.0,
+   176.0
+  ],
+  [
+   48.0,
+   176.0
+  ],
+  [
+   64.0,
+   176.0
+  ],
+  [
+   80.0,
+   176.0
+  ],
+  [
+   96.0,
+   176.0
+  ],
+  [
+   112.0,
+   176.0
+  ],
+  [
+   128.0,
+   176.0
+  ],
+  [
+   144.0,
+   176.0
+  ],
+  [
+   160.0,
+   176.0
+  ],
+  [
+   1232.0,
+   176.0
+  ],
+  [
+   1248.0,
+   176.0
+  ],
+  [
+   1264.0,
+   176.0
+  ],
+  [
+   0.0,
+   192.0
+  ],
+  [
+   16.0,
+   192.0
+  ],
+  [
+   32.0,
+   192.0
+  ],
+  [
+   48.0,
+   192.0
+  ],
+  [
+   64.0,
+   192.0
+  ],
+  [
+   80.0,
+   192.0
+  ],
+  [
+   96.0,
+   192.0
+  ],
+  [
+   112.0,
+   192.0
+  ],
+  [
+   128.0,
+   192.0
+  ],
+  [
+   144.0,
+   192.0
+  ],
+  [
+   160.0,
+   192.0
+  ],
+  [
+   1248.0,
+   192.0
+  ],
+  [
+   1264.0,
+   192.0
+  ],
+  [
+   0.0,
+   208.0
+  ],
+  [
+   16.0,
+   208.0
+  ],
+  [
+   32.0,
+   208.0
+  ],
+  [
+   48.0,
+   208.0
+  ],
+  [
+   64.0,
+   208.0
+  ],
+  [
+   80.0,
+   208.0
+  ],
+  [
+   96.0,
+   208.0
+  ],
+  [
+   112.0,
+   208.0
+  ],
+  [
+   128.0,
+   208.0
+  ],
+  [
+   144.0,
+   208.0
+  ],
+  [
+   160.0,
+   208.0
+  ],
+  [
+   1248.0,
+   208.0
+  ],
+  [
+   1264.0,
+   208.0
+  ],
+  [
+   0.0,
+   224.0
+  ],
+  [
+   16.0,
+   224.0
+  ],
+  [
+   32.0,
+   224.0
+  ],
+  [
+   48.0,
+   224.0
+  ],
+  [
+   64.0,
+   224.0
+  ],
+  [
+   80.0,
+   224.0
+  ],
+  [
+   96.0,
+   224.0
+  ],
+  [
+   112.0,
+   224.0
+  ],
+  [
+   128.0,
+   224.0
+  ],
+  [
+   144.0,
+   224.0
+  ],
+  [
+   160.0,
+   224.0
+  ],
+  [
+   1248.0,
+   224.0
+  ],
+  [
+   1264.0,
+   224.0
+  ],
+  [
+   0.0,
+   240.0
+  ],
+  [
+   16.0,
+   240.0
+  ],
+  [
+   32.0,
+   240.0
+  ],
+  [
+   48.0,
+   240.0
+  ],
+  [
+   64.0,
+   240.0
+  ],
+  [
+   80.0,
+   240.0
+  ],
+  [
+   96.0,
+   240.0
+  ],
+  [
+   112.0,
+   240.0
+  ],
+  [
+   128.0,
+   240.0
+  ],
+  [
+   1248.0,
+   240.0
+  ],
+  [
+   1264.0,
+   240.0
+  ],
+  [
+   0.0,
+   256.0
+  ],
+  [
+   16.0,
+   256.0
+  ],
+  [
+   32.0,
+   256.0
+  ],
+  [
+   48.0,
+   256.0
+  ],
+  [
+   64.0,
+   256.0
+  ],
+  [
+   80.0,
+   256.0
+  ],
+  [
+   96.0,
+   256.0
+  ],
+  [
+   112.0,
+   256.0
+  ],
+  [
+   0.0,
+   272.0
+  ],
+  [
+   16.0,
+   272.0
+  ],
+  [
+   32.0,
+   272.0
+  ],
+  [
+   48.0,
+   272.0
+  ],
+  [
+   64.0,
+   272.0
+  ],
+  [
+   80.0,
+   272.0
+  ],
+  [
+   96.0,
+   272.0
+  ],
+  [
+   0.0,
+   288.0
+  ],
+  [
+   16.0,
+   288.0
+  ],
+  [
+   32.0,
+   288.0
+  ],
+  [
+   48.0,
+   288.0
+  ],
+  [
+   64.0,
+   288.0
+  ],
+  [
+   80.0,
+   288.0
+  ],
+  [
+   0.0,
+   304.0
+  ],
+  [
+   16.0,
+   304.0
+  ],
+  [
+   32.0,
+   304.0
+  ],
+  [
+   48.0,
+   304.0
+  ],
+  [
+   0.0,
+   320.0
+  ],
+  [
+   16.0,
+   320.0
+  ],
+  [
+   32.0,
+   320.0
+  ],
+  [
+   0.0,
+   336.0
+  ],
+  [
+   1264.0,
+   448.0
+  ],
+  [
+   1264.0,
+   464.0
+  ],
+  [
+   1232.0,
+   480.0
+  ],
+  [
+   1248.0,
+   480.0
+  ],
+  [
+   1264.0,
+   480.0
+  ],
+  [
+   1216.0,
+   496.0
+  ],
+  [
+   1232.0,
+   496.0
+  ],
+  [
+   1248.0,
+   496.0
+  ],
+  [
+   1264.0,
+   496.0
+  ],
+  [
+   1216.0,
+   512.0
+  ],
+  [
+   1232.0,
+   512.0
+  ],
+  [
+   1248.0,
+   512.0
+  ],
+  [
+   1264.0,
+   512.0
+  ],
+  [
+   0.0,
+   528.0
+  ],
+  [
+   1216.0,
+   528.0
+  ],
+  [
+   1232.0,
+   528.0
+  ],
+  [
+   1248.0,
+   528.0
+  ],
+  [
+   1264.0,
+   528.0
+  ],
+  [
+   0.0,
+   544.0
+  ],
+  [
+   16.0,
+   544.0
+  ],
+  [
+   1232.0,
+   544.0
+  ],
+  [
+   1248.0,
+   544.0
+  ],
+  [
+   1264.0,
+   544.0
+  ],
+  [
+   0.0,
+   560.0
+  ],
+  [
+   16.0,
+   560.0
+  ],
+  [
+   1232.0,
+   560.0
+  ],
+  [
+   1248.0,
+   560.0
+  ],
+  [
+   1264.0,
+   560.0
+  ],
+  [
+   0.0,
+   576.0
+  ],
+  [
+   16.0,
+   576.0
+  ],
+  [
+   1232.0,
+   576.0
+  ],
+  [
+   1248.0,
+   576.0
+  ],
+  [
+   1264.0,
+   576.0
+  ],
+  [
+   0.0,
+   592.0
+  ],
+  [
+   16.0,
+   592.0
+  ],
+  [
+   32.0,
+   592.0
+  ],
+  [
+   1232.0,
+   592.0
+  ],
+  [
+   1248.0,
+   592.0
+  ],
+  [
+   1264.0,
+   592.0
+  ],
+  [
+   0.0,
+   608.0
+  ],
+  [
+   16.0,
+   608.0
+  ],
+  [
+   32.0,
+   608.0
+  ],
+  [
+   1216.0,
+   608.0
+  ],
+  [
+   1232.0,
+   608.0
+  ],
+  [
+   1248.0,
+   608.0
+  ],
+  [
+   1264.0,
+   608.0
+  ],
+  [
+   0.0,
+   624.0
+  ],
+  [
+   16.0,
+   624.0
+  ],
+  [
+   32.0,
+   624.0
+  ],
+  [
+   48.0,
+   624.0
+  ],
+  [
+   1216.0,
+   624.0
+  ],
+  [
+   1232.0,
+   624.0
+  ],
+  [
+   1248.0,
+   624.0
+  ],
+  [
+   1264.0,
+   624.0
+  ],
+  [
+   0.0,
+   640.0
+  ],
+  [
+   16.0,
+   640.0
+  ],
+  [
+   32.0,
+   640.0
+  ],
+  [
+   48.0,
+   640.0
+  ],
+  [
+   64.0,
+   640.0
+  ],
+  [
+   592.0,
+   640.0
+  ],
+  [
+   608.0,
+   640.0
+  ],
+  [
+   624.0,
+   640.0
+  ],
+  [
+   1216.0,
+   640.0
+  ],
+  [
+   1232.0,
+   640.0
+  ],
+  [
+   1248.0,
+   640.0
+  ],
+  [
+   1264.0,
+   640.0
+  ],
+  [
+   0.0,
+   656.0
+  ],
+  [
+   16.0,
+   656.0
+  ],
+  [
+   32.0,
+   656.0
+  ],
+  [
+   48.0,
+   656.0
+  ],
+  [
+   64.0,
+   656.0
+  ],
+  [
+   80.0,
+   656.0
+  ],
+  [
+   96.0,
+   656.0
+  ],
+  [
+   576.0,
+   656.0
+  ],
+  [
+   592.0,
+   656.0
+  ],
+  [
+   608.0,
+   656.0
+  ],
+  [
+   624.0,
+   656.0
+  ],
+  [
+   640.0,
+   656.0
+  ],
+  [
+   1200.0,
+   656.0
+  ],
+  [
+   1216.0,
+   656.0
+  ],
+  [
+   1232.0,
+   656.0
+  ],
+  [
+   1248.0,
+   656.0
+  ],
+  [
+   1264.0,
+   656.0
+  ],
+  [
+   0.0,
+   672.0
+  ],
+  [
+   16.0,
+   672.0
+  ],
+  [
+   32.0,
+   672.0
+  ],
+  [
+   48.0,
+   672.0
+  ],
+  [
+   64.0,
+   672.0
+  ],
+  [
+   80.0,
+   672.0
+  ],
+  [
+   96.0,
+   672.0
+  ],
+  [
+   112.0,
+   672.0
+  ],
+  [
+   128.0,
+   672.0
+  ],
+  [
+   144.0,
+   672.0
+  ],
+  [
+   160.0,
+   672.0
+  ],
+  [
+   176.0,
+   672.0
+  ],
+  [
+   192.0,
+   672.0
+  ],
+  [
+   208.0,
+   672.0
+  ],
+  [
+   224.0,
+   672.0
+  ],
+  [
+   304.0,
+   672.0
+  ],
+  [
+   320.0,
+   672.0
+  ],
+  [
+   336.0,
+   672.0
+  ],
+  [
+   560.0,
+   672.0
+  ],
+  [
+   576.0,
+   672.0
+  ],
+  [
+   592.0,
+   672.0
+  ],
+  [
+   608.0,
+   672.0
+  ],
+  [
+   624.0,
+   672.0
+  ],
+  [
+   640.0,
+   672.0
+  ],
+  [
+   656.0,
+   672.0
+  ],
+  [
+   1184.0,
+   672.0
+  ],
+  [
+   1200.0,
+   672.0
+  ],
+  [
+   1216.0,
+   672.0
+  ],
+  [
+   1232.0,
+   672.0
+  ],
+  [
+   1248.0,
+   672.0
+  ],
+  [
+   1264.0,
+   672.0
+  ],
+  [
+   0.0,
+   688.0
+  ],
+  [
+   16.0,
+   688.0
+  ],
+  [
+   32.0,
+   688.0
+  ],
+  [
+   48.0,
+   688.0
+  ],
+  [
+   64.0,
+   688.0
+  ],
+  [
+   80.0,
+   688.0
+  ],
+  [
+   96.0,
+   688.0
+  ],
+  [
+   112.0,
+   688.0
+  ],
+  [
+   128.0,
+   688.0
+  ],
+  [
+   144.0,
+   688.0
+  ],
+  [
+   160.0,
+   688.0
+  ],
+  [
+   176.0,
+   688.0
+  ],
+  [
+   192.0,
+   688.0
+  ],
+  [
+   208.0,
+   688.0
+  ],
+  [
+   224.0,
+   688.0
+  ],
+  [
+   240.0,
+   688.0
+  ],
+  [
+   256.0,
+   688.0
+  ],
+  [
+   272.0,
+   688.0
+  ],
+  [
+   288.0,
+   688.0
+  ],
+  [
+   304.0,
+   688.0
+  ],
+  [
+   320.0,
+   688.0
+  ],
+  [
+   336.0,
+   688.0
+  ],
+  [
+   352.0,
+   688.0
+  ],
+  [
+   368.0,
+   688.0
+  ],
+  [
+   384.0,
+   688.0
+  ],
+  [
+   400.0,
+   688.0
+  ],
+  [
+   416.0,
+   688.0
+  ],
+  [
+   432.0,
+   688.0
+  ],
+  [
+   448.0,
+   688.0
+  ],
+  [
+   464.0,
+   688.0
+  ],
+  [
+   480.0,
+   688.0
+  ],
+  [
+   496.0,
+   688.0
+  ],
+  [
+   512.0,
+   688.0
+  ],
+  [
+   528.0,
+   688.0
+  ],
+  [
+   544.0,
+   688.0
+  ],
+  [
+   560.0,
+   688.0
+  ],
+  [
+   576.0,
+   688.0
+  ],
+  [
+   592.0,
+   688.0
+  ],
+  [
+   608.0,
+   688.0
+  ],
+  [
+   624.0,
+   688.0
+  ],
+  [
+   640.0,
+   688.0
+  ],
+  [
+   656.0,
+   688.0
+  ],
+  [
+   672.0,
+   688.0
+  ],
+  [
+   688.0,
+   688.0
+  ],
+  [
+   896.0,
+   688.0
+  ],
+  [
+   912.0,
+   688.0
+  ],
+  [
+   928.0,
+   688.0
+  ],
+  [
+   944.0,
+   688.0
+  ],
+  [
+   960.0,
+   688.0
+  ],
+  [
+   976.0,
+   688.0
+  ],
+  [
+   1168.0,
+   688.0
+  ],
+  [
+   1184.0,
+   688.0
+  ],
+  [
+   1200.0,
+   688.0
+  ],
+  [
+   1216.0,
+   688.0
+  ],
+  [
+   1232.0,
+   688.0
+  ],
+  [
+   1248.0,
+   688.0
+  ],
+  [
+   1264.0,
+   688.0
+  ],
+  [
+   0.0,
+   704.0
+  ],
+  [
+   16.0,
+   704.0
+  ],
+  [
+   32.0,
+   704.0
+  ],
+  [
+   48.0,
+   704.0
+  ],
+  [
+   64.0,
+   704.0
+  ],
+  [
+   80.0,
+   704.0
+  ],
+  [
+   96.0,
+   704.0
+  ],
+  [
+   112.0,
+   704.0
+  ],
+  [
+   128.0,
+   704.0
+  ],
+  [
+   144.0,
+   704.0
+  ],
+  [
+   160.0,
+   704.0
+  ],
+  [
+   176.0,
+   704.0
+  ],
+  [
+   192.0,
+   704.0
+  ],
+  [
+   208.0,
+   704.0
+  ],
+  [
+   224.0,
+   704.0
+  ],
+  [
+   240.0,
+   704.0
+  ],
+  [
+   256.0,
+   704.0
+  ],
+  [
+   272.0,
+   704.0
+  ],
+  [
+   288.0,
+   704.0
+  ],
+  [
+   304.0,
+   704.0
+  ],
+  [
+   320.0,
+   704.0
+  ],
+  [
+   336.0,
+   704.0
+  ],
+  [
+   352.0,
+   704.0
+  ],
+  [
+   368.0,
+   704.0
+  ],
+  [
+   384.0,
+   704.0
+  ],
+  [
+   400.0,
+   704.0
+  ],
+  [
+   416.0,
+   704.0
+  ],
+  [
+   432.0,
+   704.0
+  ],
+  [
+   448.0,
+   704.0
+  ],
+  [
+   464.0,
+   704.0
+  ],
+  [
+   480.0,
+   704.0
+  ],
+  [
+   496.0,
+   704.0
+  ],
+  [
+   512.0,
+   704.0
+  ],
+  [
+   528.0,
+   704.0
+  ],
+  [
+   544.0,
+   704.0
+  ],
+  [
+   560.0,
+   704.0
+  ],
+  [
+   576.0,
+   704.0
+  ],
+  [
+   592.0,
+   704.0
+  ],
+  [
+   608.0,
+   704.0
+  ],
+  [
+   624.0,
+   704.0
+  ],
+  [
+   640.0,
+   704.0
+  ],
+  [
+   656.0,
+   704.0
+  ],
+  [
+   672.0,
+   704.0
+  ],
+  [
+   688.0,
+   704.0
+  ],
+  [
+   704.0,
+   704.0
+  ],
+  [
+   720.0,
+   704.0
+  ],
+  [
+   848.0,
+   704.0
+  ],
+  [
+   864.0,
+   704.0
+  ],
+  [
+   880.0,
+   704.0
+  ],
+  [
+   896.0,
+   704.0
+  ],
+  [
+   912.0,
+   704.0
+  ],
+  [
+   928.0,
+   704.0
+  ],
+  [
+   944.0,
+   704.0
+  ],
+  [
+   960.0,
+   704.0
+  ],
+  [
+   976.0,
+   704.0
+  ],
+  [
+   992.0,
+   704.0
+  ],
+  [
+   1008.0,
+   704.0
+  ],
+  [
+   1088.0,
+   704.0
+  ],
+  [
+   1104.0,
+   704.0
+  ],
+  [
+   1120.0,
+   704.0
+  ],
+  [
+   1136.0,
+   704.0
+  ],
+  [
+   1152.0,
+   704.0
+  ],
+  [
+   1168.0,
+   704.0
+  ],
+  [
+   1184.0,
+   704.0
+  ],
+  [
+   1200.0,
+   704.0
+  ],
+  [
+   1216.0,
+   704.0
+  ],
+  [
+   1232.0,
+   704.0
+  ],
+  [
+   1248.0,
+   704.0
+  ],
+  [
+   1264.0,
+   704.0
+  ]
+ ],
+ "notte_diagonale": [
+  [
+   141,
+   137,
+   79
+  ],
+  [
+   0,
+   0,
+   46
+  ]
+ ]
+}
