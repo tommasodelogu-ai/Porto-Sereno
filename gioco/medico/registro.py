@@ -306,14 +306,14 @@ class Registro:
             rec["velocita_picco_gradi_s"] = round(v_max, 1)
 
             # Indice di fluidita' (0..100%): combina velocity ratio (v_med/v_max) e penalita' jerk
-            vel_ratio = clamp(v_med / max(1.0, v_max), 0.0, 1.0)
+            vel_ratio = v_med / max(1.0, v_max)
             score_vel = clamp(vel_ratio / 0.55, 0.0, 1.0)
             if s["jerk_cnt"] > 0:
                 j_med = s["jerk_sum"] / s["jerk_cnt"]
                 score_jerk = 1.0 / (1.0 + j_med / 2500.0)
             else:
                 score_jerk = 1.0
-            rec["fluidita_pct"] = round(clamp((0.55 * score_vel + 0.45 * score_jerk) * 100.0, 0.0, 100.0), 1)
+            rec["fluidita_pct"] = round((0.55 * score_vel + 0.45 * score_jerk) * 100.0, 1)
 
         # Indice di affaticamento: calo % velocita' nella seconda meta' rispetto alla prima
         blks = s["blk_speeds"]

@@ -84,7 +84,7 @@ def avanzamento_visivo(prog, z):
     """(frazione 0..1, completo) verso la prossima fase di z (per la barretta dei cartelli)."""
     n, fr = quante(prog, z)
     tot = len(_per_zona().get(z, []))
-    return (1.0, True) if n >= tot else (clamp(fr, 0.0, 1.0), False)
+    return (1.0, True) if n >= tot else (fr, False)
 
 
 def tappa(vis):

@@ -829,10 +829,9 @@ class HubIsola(HubMappa):
         # Stelle progressive (5 stelle): avanzano sia col progresso del gioco sia con le ripetizioni fatte
         u = self.app.user
         fr, completo = self.avanzamento(g)
-        fr = clamp(fr, 0.0, 1.0)
         plays = int(u.get("plays", {}).get(g, 0)) if isinstance(u.get("plays"), dict) else 0
         maxato = bool(completo) and fr >= 1.0 - 1e-6
-        stelle = 5.0 if maxato else clamp(max(fr * 5.0, min(5.0, plays / 3.0)), 0.0, 5.0)
+        stelle = 5.0 if maxato else max(fr * 5.0, min(5.0, plays / 3.0))
         cy_st = py_in + ph_in - 24
         x_dopo = _disegna_stelle_menu(surf, x_txt, cy_st, stelle, n=5, r=14, gap=34, attivo=sel)
 
@@ -1072,7 +1071,6 @@ class HubIsola(HubMappa):
         text(s, fit(sub, f_sub, lw), f_sub, col_sub, (x0, oy + S(37)), "midleft", shadow=_OMBRA_SCURA)
 
         fr, completo = self.avanzamento(g)
-        fr = clamp(fr, 0.0, 1.0)
         maxato = bool(completo) and fr >= 1.0 - 1e-6
         fr_bar = 1.0 if maxato else fr
         bh = max(7, S(9))
@@ -1252,7 +1250,7 @@ class HubIsola(HubMappa):
 
     def _k_costruzione(self, i):
         d, sf = self._tempo_costruzione()
-        return smooth(clamp((self.riv_t - i * sf) / d, 0, 1))
+        return smooth((self.riv_t - i * sf) / d)
 
     def _passo_rivelazione(self, dt):
         self.riv_t += dt
